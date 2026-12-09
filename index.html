@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Luật GD 2026" />
+  <meta name="theme-color" content="#0f2942" />
+  <title>Học Nhanh Luật Giáo Dục 2026 (VBHN 72 - V2 Audio)</title>
+  <style>
+    :root {
+      --bg: #f3f7fb;
+      --surface: #ffffff;
+      --surface-alt: #edf3f9;
+      --text: #102a43;
+      --text-muted: #486581;
+      --border: #d9e2ec;
+      --primary: #0f2942;
+      --primary-hover: #1d4063;
+      --teal: #0d9488;
+      --teal-soft: #ccfbf1;
+      --teal-text: #115e59;
+      --accent: #f59e0b;
+      --accent-soft: #fef3c7;
+      --accent-text: #92400e;
+      --success: #059669;
+      --success-soft: #d1fae5;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --muted-bg: #e2e8f0;
+      --muted-text: #475569;
+      --shadow: 0 4px 16px rgba(15, 41, 66, 0.08);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0a1420;
+      --surface: #122133;
+      --surface-alt: #1a2e46;
+      --text: #f0f4f8;
+      --text-muted: #9fb3c8;
+      --border: #243b53;
+      --primary: #1e3a5f;
+      --primary-hover: #2b4f7d;
+      --teal: #14b8a6;
+      --teal-soft: #134e4a;
+      --teal-text: #99f6e4;
+      --accent: #fbbf24;
+      --accent-soft: #452704;
+      --accent-text: #fde68a;
+      --success: #10b981;
+      --success-soft: #064e3b;
+      --danger: #f87171;
+      --danger-soft: #450a0a;
+      --muted-bg: #243b53;
+      --muted-text: #9fb3c8;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.38);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.55; min-height: 100vh;
+    }
+
+    /* Header */
+    .app-header {
+      position: sticky; top: 0; z-index: 40;
+      background: linear-gradient(135deg, #0f2942, #163a5c);
+      color: #ffffff; box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+    .header-inner {
+      max-width: 1000px; margin: 0 auto; padding: 10px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-icon {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, #14b8a6, #0d9488);
+      color: #ffffff; display: flex; align-items: center; justify-content: center;
+      font-size: 19px; font-weight: 800; flex-shrink: 0;
+    }
+    .brand-title { font-size: 15px; font-weight: 800; margin: 0; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-sub { font-size: 11px; color: #bcccdc; margin: 2px 0 0; }
+
+    .header-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .progress-wrap { width: 122px; }
+    .progress-text { font-size: 11px; font-weight: 700; color: #99f6e4; text-align: right; margin-bottom: 3px; }
+    .progress-bar-bg { height: 7px; background: rgba(255,255,255,0.18); border-radius: 99px; overflow: hidden; }
+    .progress-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #14b8a6, #fbbf24); border-radius: 99px; transition: width 0.35s ease; }
+
+    .icon-btn {
+      width: 36px; height: 36px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.1); color: #ffffff;
+      font-size: 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    }
+    .icon-btn:active { transform: scale(0.94); }
+
+    /* Desktop Nav */
+    .desktop-nav {
+      display: none; max-width: 1000px; margin: 0 auto; padding: 0 14px 10px; gap: 8px;
+    }
+    .desktop-nav .nav-btn {
+      flex: 1; padding: 9px 10px; border-radius: 10px; border: none;
+      background: rgba(255,255,255,0.1); color: #d9e2ec;
+      font-size: 13px; font-weight: 700; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .desktop-nav .nav-btn.active { background: #14b8a6; color: #ffffff; }
+
+    /* Mobile Bottom Nav */
+    .mobile-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
+      background: var(--surface); border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -4px 14px rgba(0,0,0,0.08);
+    }
+    .mobile-nav .nav-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px; padding: 5px 2px; border-radius: 10px; cursor: pointer;
+      font-size: 10.5px; font-weight: 700;
+    }
+    .mobile-nav .nav-btn .nav-ico { font-size: 18px; line-height: 1.1; }
+    .mobile-nav .nav-btn.active { color: var(--teal-text); background: var(--teal-soft); }
+
+    @media (min-width: 720px) {
+      .desktop-nav { display: flex; }
+      .mobile-nav { display: none; }
+      .progress-wrap { width: 170px; }
+    }
+
+    /* Main */
+    .main-wrap { max-width: 1000px; margin: 0 auto; padding: 14px 14px 135px; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Cards & Controls */
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); margin-bottom: 12px;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .row-between { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+
+    .input, .select {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface-alt);
+      color: var(--text); font-size: 14px; outline: none;
+    }
+    .input:focus, .select:focus { border-color: var(--teal); }
+
+    .btn {
+      padding: 9px 13px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-alt); color: var(--text);
+      font-size: 13px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      transition: transform 0.1s;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn-primary { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .btn-teal { background: var(--teal); color: #ffffff; border-color: var(--teal); }
+    .btn-accent { background: var(--accent); color: #0f2942; border-color: var(--accent); }
+    .btn-success { background: var(--success); color: #ffffff; border-color: var(--success); }
+    .btn-danger { background: var(--danger); color: #ffffff; border-color: var(--danger); }
+    .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+
+    /* Pills */
+    .pills { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill {
+      flex-shrink: 0; padding: 6px 12px; border-radius: 99px;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--text-muted); font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .pill.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+
+    /* Tags & Badges */
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 800; }
+    .badge-new { background: var(--teal-soft); color: var(--teal-text); }
+    .badge-hl { background: var(--accent-soft); color: var(--accent-text); }
+    .badge-rep { background: var(--muted-bg); color: var(--muted-text); }
+    .badge-ok { background: var(--success-soft); color: var(--success); }
+    .badge-warn { background: var(--accent-soft); color: var(--accent-text); }
+
+    /* Article Card */
+    .article-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; box-shadow: var(--shadow);
+    }
+    .article-card.mastered { border-left: 4px solid var(--success); }
+    .article-card.repealed { opacity: 0.72; border-left: 4px solid var(--muted-text); }
+    .article-head {
+      padding: 12px 14px; display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; cursor: pointer;
+    }
+    .article-num {
+      display: inline-block; padding: 2px 8px; border-radius: 6px;
+      background: var(--primary); color: #ffffff; font-size: 11px; font-weight: 800; margin-right: 5px;
+    }
+    .article-title { font-size: 15px; font-weight: 800; color: var(--text); }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin-top: 4px; font-size: 11px; color: var(--text-muted); }
+    .article-body { padding: 0 14px 14px; border-top: 1px solid var(--border); display: none; }
+    .article-card.open .article-body { display: block; }
+
+    .clause-list { margin: 10px 0; padding: 0; list-style: none; }
+    .clause-item { padding: 6px 0; font-size: 14px; border-bottom: 1px dashed var(--border); }
+    .clause-item:last-child { border-bottom: none; }
+    .clause-sub { padding-left: 16px; color: var(--text-muted); font-size: 13.5px; }
+
+    /* Cloze Active Recall */
+    .kw {
+      font-weight: 700; color: var(--primary); background: var(--surface-alt);
+      padding: 1px 5px; border-radius: 5px;
+    }
+    [data-theme="dark"] .kw { color: #93c5fd; }
+    .cloze-on .kw {
+      background: var(--primary); color: transparent; cursor: pointer; user-select: none; transition: all 0.2s;
+    }
+    .cloze-on .kw.revealed { background: var(--teal-soft); color: var(--teal-text); }
+
+    .tip-box {
+      background: var(--accent-soft); color: var(--accent-text);
+      padding: 8px 11px; border-radius: 9px; font-size: 12.5px; font-weight: 600; margin-top: 8px;
+    }
+    .teal-box {
+      background: var(--teal-soft); color: var(--teal-text);
+      padding: 9px 12px; border-radius: 9px; font-size: 13px; font-weight: 600; margin-top: 8px;
+    }
+
+    /* Audio Tab */
+    .audio-hero {
+      background: linear-gradient(135deg, #0f2942, #115e59);
+      color: #ffffff; border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: var(--shadow);
+    }
+    .audio-now-chap { font-size: 11px; color: #99f6e4; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+    .audio-now-title { font-size: 18px; font-weight: 800; margin: 4px 0 10px; }
+    .audio-status-bar {
+      background: rgba(255,255,255,0.12); border-radius: 10px; padding: 10px 12px;
+      font-size: 13.5px; min-height: 52px; margin-bottom: 12px; border-left: 4px solid #14b8a6;
+    }
+    .reflex-box {
+      display: none; background: #452704; border: 1px solid #fbbf24; color: #fef3c7;
+      border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-weight: 700; font-size: 13px;
+    }
+    .reflex-box.show { display: block; }
+    .audio-controls { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 6px; }
+    .ctrl-btn {
+      width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.12); color: #ffffff; font-size: 17px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .ctrl-btn.play-main {
+      width: 56px; height: 56px; border-radius: 16px; background: #14b8a6; color: #ffffff;
+      font-size: 22px; border: none; font-weight: 800;
+    }
+    .ctrl-btn.active-toggle { background: #fbbf24; color: #0f2942; border-color: #fbbf24; }
+
+    .lyrics-box {
+      max-height: 250px; overflow-y: auto; border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px; background: var(--surface-alt);
+    }
+    .lyric-line { padding: 7px 10px; border-radius: 8px; font-size: 13.5px; margin-bottom: 4px; border-left: 3px solid transparent; }
+    .lyric-line.active { background: var(--teal-soft); color: var(--teal-text); border-left-color: var(--teal); font-weight: 700; }
+
+    .playlist-scroll { max-height: 270px; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; }
+    .playlist-item {
+      width: 100%; text-align: left; padding: 9px 11px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--surface-alt); color: var(--text);
+      font-size: 13px; font-weight: 600; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .playlist-item.current { background: var(--primary); color: #99f6e4; border-color: var(--primary); }
+
+    /* Grids */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 640px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+      .grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+    }
+
+    /* Flashcard 3D */
+    .fc-scene { perspective: 1000px; margin: 12px 0; }
+    .fc-card {
+      position: relative; width: 100%; min-height: 320px;
+      transform-style: preserve-3d; transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); cursor: pointer;
+    }
+    .fc-card.flipped { transform: rotateY(180deg); }
+    .fc-face {
+      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      border-radius: 18px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow); overflow-y: auto;
+    }
+    .fc-front { background: linear-gradient(135deg, #0f2942, #115e59); color: #ffffff; border: 1px solid #14b8a6; }
+    .fc-back { background: var(--surface); color: var(--text); border: 2px solid var(--teal); transform: rotateY(180deg); }
+    .fc-center { text-align: center; margin: auto 0; }
+    .fc-big { font-size: 22px; font-weight: 900; color: #99f6e4; margin-bottom: 8px; line-height: 1.3; }
+    .fc-hint { font-size: 13px; color: #d9e2ec; }
+
+    /* Quiz & Match */
+    .quiz-opt {
+      width: 100%; text-align: left; padding: 12px 14px; border-radius: 11px;
+      border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 14px; font-weight: 600; cursor: pointer; margin-bottom: 8px;
+    }
+    .quiz-opt.correct { background: var(--success-soft); border-color: var(--success); }
+    .quiz-opt.wrong { background: var(--danger-soft); border-color: var(--danger); }
+
+    .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .match-item {
+      width: 100%; text-align: left; padding: 10px 11px; border-radius: 10px;
+      border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 13px; font-weight: 700; cursor: pointer; margin-bottom: 8px; min-height: 56px;
+    }
+    .match-item.selected { border-color: var(--teal); background: var(--teal-soft); color: var(--teal-text); }
+    .match-item.matched { border-color: var(--success); background: var(--success-soft); opacity: 0.5; pointer-events: none; }
+    .match-item.error { border-color: var(--danger); background: var(--danger-soft); }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--surface-alt); font-weight: 800; }
+    .chap-row { cursor: pointer; }
+    .chap-row:hover td { background: var(--surface-alt); }
+
+    /* Mini Player */
+    .mini-player {
+      display: none; position: fixed;
+      bottom: calc(64px + env(safe-area-inset-bottom, 0px)); left: 10px; right: 10px; z-index: 44;
+      background: #0f2942; color: #ffffff; border: 1px solid #14b8a6;
+      border-radius: 14px; padding: 9px 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.32);
+      align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .mini-player.show { display: flex; }
+    @media (min-width: 720px) { .mini-player { bottom: 18px; left: auto; right: 20px; width: 380px; } }
+    .mini-info { min-width: 0; flex: 1; cursor: pointer; }
+    .mini-title { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mini-sub { font-size: 11px; color: #99f6e4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Toast */
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%); z-index: 60;
+      background: #102a43; color: #ffffff; padding: 9px 16px; border-radius: 99px;
+      font-size: 13px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,0.28);
+      opacity: 0; pointer-events: none; transition: opacity 0.25s; max-width: 92%; text-align: center;
+    }
+    .toast.show { opacity: 1; }
+
+    .label-sm { display: block; font-size: 11px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; margin-bottom: 4px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">📘</div>
+        <div>
+          <h1 class="brand-title">Luật Giáo Dục 2026 <span style="color:#5eead4;">V2</span></h1>
+          <p class="brand-sub">VBHN 72/VBHN-VPQH • 9 Chương • 100 Điều hiệu lực</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="progress-wrap">
+          <div class="progress-text" id="progressText">0/100 Điều</div>
+          <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressBar"></div></div>
+        </div>
+        <button class="icon-btn" id="themeToggleBtn" title="Chế độ Sáng/Tối">🌙</button>
+      </div>
+    </div>
+    <nav class="desktop-nav">
+      <button class="nav-btn active" data-tab="study">📖 Sổ tay</button>
+      <button class="nav-btn" data-tab="audio">🎧 Nghe Luật</button>
+      <button class="nav-btn" data-tab="flashcard">🃏 Flashcard</button>
+      <button class="nav-btn" data-tab="quiz">🎯 Luyện thi</button>
+      <button class="nav-btn" data-tab="cheatsheet">🧠 Mẹo nhớ</button>
+    </nav>
+  </header>
+
+  <div class="toast" id="toast"></div>
+
+  <main class="main-wrap">
+
+    <!-- ==================== TAB 1: SỔ TAY ==================== -->
+    <section class="tab-panel active" id="tab-study">
+      <div class="card">
+        <div class="row" style="margin-bottom:10px;">
+          <input type="text" id="studySearch" class="input" style="flex:1; min-width:180px;" placeholder="🔍 Tìm số điều, từ khóa (vd: miễn học phí, 20%, cấp xã, 66a, SGK)..." />
+          <button class="btn" id="clozeToggleBtn">👁️ Che từ khóa: TẮT</button>
+        </div>
+        <div class="pills" id="chapterPills" style="margin-bottom:8px;"></div>
+        <div class="row-between">
+          <div class="row">
+            <button class="btn btn-sm btn-primary" data-sfilter="all">Tất cả</button>
+            <button class="btn btn-sm" data-sfilter="new2026">✨ Mới 2026</button>
+            <button class="btn btn-sm" data-sfilter="unmastered">Chưa thuộc</button>
+            <button class="btn btn-sm" data-sfilter="mastered">Đã thuộc</button>
+          </div>
+          <div class="row">
+            <label class="row" style="font-size:12px; font-weight:700; cursor:pointer; color:var(--text-muted);">
+              <input type="checkbox" id="hideRepealedChk" checked /> Ẩn 18 Điều đã bãi bỏ
+            </label>
+            <button class="btn btn-sm" id="expandAllBtn">Mở hết</button>
+            <button class="btn btn-sm" id="collapseAllBtn">Thu gọn</button>
+          </div>
+        </div>
+      </div>
+      <div id="studyList"></div>
+    </section>
+
+    <!-- ==================== TAB 2: NGHE LUẬT (AUDIO) ==================== -->
+    <section class="tab-panel" id="tab-audio">
+      <div id="audioUnsupportedBox" class="card hidden" style="border-color:var(--danger); background:var(--danger-soft);">
+        <strong>⚠️ Trình duyệt này không hỗ trợ đọc giọng nói.</strong>
+        <p style="margin:6px 0 0; font-size:13px;">Hãy mở link trực tiếp bằng <strong>Safari</strong> (iPhone) hoặc <strong>Chrome</strong> (Android/Máy tính) thay vì mở trong Zalo/Messenger.</p>
+      </div>
+
+      <div class="audio-hero">
+        <div class="row-between">
+          <div class="audio-now-chap" id="audioNowChap">Chương I • Những quy định chung</div>
+          <button class="btn btn-sm" id="testAudioBtn" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.3);">🔊 Thử âm thanh</button>
+        </div>
+        <div class="audio-now-title" id="audioNowTitle">Điều 1. Phạm vi điều chỉnh</div>
+        <div class="audio-status-bar" id="audioCurrentSentence">Nhấn ▶ để bắt đầu nghe (tự động bỏ qua 18 Điều đã bãi bỏ).</div>
+        <div class="reflex-box" id="reflexBox">
+          🧠 Tự nhẩm nội dung Điều này trong đầu... Còn <span id="reflexSec">4</span> giây
+        </div>
+        <div class="audio-controls">
+          <button class="ctrl-btn" id="audioLoopBtn" title="Lặp lại 1 Điều">🔁</button>
+          <button class="ctrl-btn" id="audioPrevBtn" title="Bài trước">⏮</button>
+          <button class="ctrl-btn play-main" id="audioPlayBtn" title="Phát / Dừng">▶</button>
+          <button class="ctrl-btn" id="audioNextBtn" title="Bài tiếp">⏭</button>
+          <button class="ctrl-btn" id="audioStopBtn" title="Dừng hẳn">⏹</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="grid-3" style="margin-bottom:10px;">
+          <div>
+            <label class="label-sm">Chế độ nghe</label>
+            <select id="audioMode" class="select">
+              <option value="continuous">🎙️ Nghe liên tục đầy đủ</option>
+              <option value="reflex">⚡ Phản xạ (Hỏi - Dừng 4s - Đáp)</option>
+              <option value="summary">🚀 Tóm tắt siêu ngắn</option>
+            </select>
+          </div>
+          <div>
+            <label class="label-sm">Nguồn phát (bỏ qua bãi bỏ)</label>
+            <select id="audioSource" class="select">
+              <option value="all">Toàn bộ 100 Điều hiệu lực</option>
+              <option value="new2026">✨ Chỉ các Điều Mới 2026</option>
+              <option value="unmastered">📌 Chỉ các Điều chưa thuộc</option>
+            </select>
+          </div>
+          <div>
+            <label class="label-sm">Giọng đọc</label>
+            <select id="audioVoice" class="select">
+              <option value="">Tự động (Tiếng Việt)</option>
+            </select>
+          </div>
+        </div>
+        <div class="row-between">
+          <div class="row">
+            <span class="label-sm" style="margin:0;">Tốc độ:</span>
+            <button class="btn btn-sm" data-rate="0.8">0.8x</button>
+            <button class="btn btn-sm btn-primary" data-rate="1">1.0x</button>
+            <button class="btn btn-sm" data-rate="1.2">1.2x</button>
+            <button class="btn btn-sm" data-rate="1.4">1.4x</button>
+          </div>
+          <div class="row">
+            <span class="label-sm" style="margin:0;">⏰ Hẹn giờ:</span>
+            <select id="audioSleep" class="select" style="width:auto; padding:6px 10px; font-size:12px;">
+              <option value="0">Tắt</option>
+              <option value="10">10 phút</option>
+              <option value="15">15 phút</option>
+              <option value="30">30 phút</option>
+            </select>
+            <span id="sleepBadge" class="badge badge-warn hidden"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="row-between" style="margin-bottom:8px;">
+            <span class="label-sm" style="margin:0;">Lời đang đọc</span>
+            <button class="btn btn-sm" id="audioMarkMasteredBtn">+ Đánh dấu thuộc</button>
+          </div>
+          <div class="lyrics-box" id="audioLyrics"></div>
+        </div>
+        <div class="card">
+          <div class="row-between" style="margin-bottom:8px;">
+            <span class="label-sm" style="margin:0;">Danh sách phát (<span id="playlistCount">100</span> Điều)</span>
+          </div>
+          <div class="playlist-scroll" id="audioPlaylist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: FLASHCARD 3D ==================== -->
+    <section class="tab-panel" id="tab-flashcard">
+      <div class="card">
+        <div class="grid-2" style="margin-bottom:10px;">
+          <div>
+            <label class="label-sm">Phạm vi thẻ (chỉ Điều hiệu lực)</label>
+            <select id="fcFilter" class="select">
+              <option value="all">Toàn bộ 100 Điều hiệu lực</option>
+              <option value="new2026">✨ Chỉ các Điều Mới 2026</option>
+              <option value="unmastered">📌 Chỉ các Điều chưa thuộc</option>
+            </select>
+          </div>
+          <div>
+            <label class="label-sm">Kiểu mặt trước</label>
+            <select id="fcMode" class="select">
+              <option value="num2title">Số Điều → Tên & Ý chính</option>
+              <option value="title2num">Tên Điều → Số Điều & Ý chính</option>
+              <option value="sum2num">Tóm tắt → Đoán Số Điều</option>
+            </select>
+          </div>
+        </div>
+        <div class="row-between">
+          <label class="row" style="font-size:13px; font-weight:700; cursor:pointer;">
+            <input type="checkbox" id="fcAutoRead" /> 🔊 Tự động đọc khi chuyển thẻ
+          </label>
+          <span class="badge badge-new" id="fcCounter">Thẻ 1 / 100</span>
+        </div>
+      </div>
+
+      <div class="fc-scene">
+        <div class="fc-card" id="fcCard">
+          <div class="fc-face fc-front">
+            <div class="row-between">
+              <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff;" id="fcFrontChap">Chương I</span>
+              <button class="btn btn-sm btn-accent" id="fcReadFrontBtn">🔊 Đọc thẻ</button>
+            </div>
+            <div class="fc-center">
+              <div class="fc-big" id="fcFrontMain">Điều 1</div>
+              <div class="fc-hint">Chạm vào thẻ (hoặc phím Space) để lật xem đáp án</div>
+            </div>
+            <div style="text-align:center; font-size:12px; color:#bcccdc;" id="fcFrontStatus">Trạng thái: ○ Chưa thuộc</div>
+          </div>
+          <div class="fc-face fc-back">
+            <div class="row-between" style="border-bottom:1px solid var(--border); padding-bottom:8px; margin-bottom:8px;">
+              <strong id="fcBackTitle" style="font-size:15px;">Điều 1. Phạm vi điều chỉnh</strong>
+              <button class="btn btn-sm btn-teal" id="fcReadBackBtn">🔊 Đọc đáp án</button>
+            </div>
+            <div id="fcBackContent" style="font-size:13.5px; flex:1;"></div>
+            <div class="teal-box" id="fcBackTip"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row-between">
+        <button class="btn" id="fcPrevBtn">⬅ Trước</button>
+        <div class="row">
+          <button class="btn btn-danger" id="fcReviewBtn">🔄 Chưa thuộc</button>
+          <button class="btn btn-success" id="fcMasteredBtn">✅ Đã thuộc</button>
+        </div>
+        <button class="btn" id="fcNextBtn">Sau ➡</button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: LUYỆN THI & GHÉP CẶP ==================== -->
+    <section class="tab-panel" id="tab-quiz">
+      <div class="card">
+        <div class="row-between">
+          <div class="row">
+            <button class="btn btn-primary" id="modeQuizBtn">📝 Trắc nghiệm (35+ câu)</button>
+            <button class="btn" id="modeMatchBtn">🧩 Ghép cặp phản xạ</button>
+          </div>
+          <span class="badge badge-ok" id="quizScoreBadge">Điểm: 0/0</span>
+        </div>
+      </div>
+
+      <div id="quizPanel">
+        <div class="card">
+          <div class="row-between" style="margin-bottom:10px;">
+            <div class="row">
+              <select id="quizScope" class="select" style="width:auto; padding:6px 10px; font-size:12.5px;">
+                <option value="10">10 câu sát đề (Trộn nhanh)</option>
+                <option value="20">20 câu sát đề</option>
+                <option value="35" selected>Toàn bộ 35 câu trọng tâm 2026</option>
+                <option value="dyn">Tự sinh 15 câu nhận diện Điều</option>
+              </select>
+              <button class="btn btn-sm btn-teal" id="quizRestartBtn">🔀 Bắt đầu mới</button>
+            </div>
+            <span class="badge badge-warn" id="quizNumLabel">Câu 1 / 35</span>
+          </div>
+          <div id="quizQuestion" style="font-size:16px; font-weight:800; margin-bottom:14px;"></div>
+          <div id="quizOptions"></div>
+          <div id="quizExplain" class="teal-box hidden" style="margin-top:10px;"></div>
+          <div class="row-between" style="margin-top:12px;">
+            <span id="quizFeedback" style="font-weight:800; font-size:13px;"></span>
+            <button class="btn btn-primary hidden" id="quizNextBtn">Câu tiếp theo ➡</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="matchPanel" class="hidden">
+        <div class="card">
+          <div class="row-between" style="margin-bottom:10px;">
+            <div>
+              <strong>Ghép 6 cặp Số Điều ↔ Tên Điều</strong>
+              <div style="font-size:12px; color:var(--text-muted);" id="matchRecordText">Kỷ lục tốt nhất: Chưa có</div>
+            </div>
+            <div class="row">
+              <select id="matchChapter" class="select" style="width:auto; padding:6px 10px; font-size:12px;">
+                <option value="all">Ngẫu nhiên toàn Luật</option>
+              </select>
+              <span class="badge badge-warn" id="matchTimer">⏱ 0s</span>
+              <button class="btn btn-sm btn-primary" id="matchRestartBtn">Chơi lại</button>
+            </div>
+          </div>
+          <div class="match-grid">
+            <div id="matchLeft"></div>
+            <div id="matchRight"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: MẸO NHỚ & CON SỐ VÀNG ==================== -->
+    <section class="tab-panel" id="tab-cheatsheet">
+      <div class="card">
+        <h2 style="margin:0 0 8px; font-size:16px;">🗺️ 1. Sơ đồ 9 Chương (chạm vào Chương để mở Sổ tay)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Chương</th><th>Khoảng Điều</th><th>Hiệu lực / Bãi bỏ</th><th>Nội dung cốt lõi</th></tr></thead>
+            <tbody id="chapterMapBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px; font-size:16px;">✨ 2. 10 Điểm mới chấn động của Luật 123/2025/QH15 (2026)</h2>
+        <div class="teal-box" style="margin-bottom:8px;">
+          <strong>🗓️ Mốc hiệu lực chung 01/01/2026:</strong><br/>
+          1. <strong>Bỏ bằng tốt nghiệp THCS</strong>: Hiệu trưởng chỉ xác nhận học bạ hoàn thành THCS (Đ12, Đ34, Đ45).<br/>
+          2. <strong>Thêm cấp học Trung học nghề</strong> (cùng cấp học với THPT, dành cho người xong THCS) (Đ6, Đ35).<br/>
+          3. <strong>Một bộ SGK thống nhất toàn quốc</strong> do Bộ trưởng GD&ĐT quyết định (Đ32).<br/>
+          4. <strong>Ngân sách giáo dục: 20% – 5% – 3%</strong> (tối thiểu 20% tổng chi NSNN, chi đầu tư ≥5%, GDĐH ≥3%) (Đ96).<br/>
+          5. <strong>Miễn học phí công lập</strong> (MN, PT, GDTX) & <strong>Hỗ trợ học phí</strong> cho dân lập/tư thục (Đ99).<br/>
+          6. <strong>Kết thúc Hội đồng trường công lập</strong> bậc MN & PT từ 01/01/2026, bàn giao hiệu trưởng & báo cáo trong 06 tháng (Đ55, Đ2 L123).<br/>
+          7. <strong>Bổ sung Điều 66a & 66b</strong>: CBQLGD (công chức), CBQL CSGD (viên chức) và Nhân sự hỗ trợ GD công lập đều hưởng phụ cấp ưu đãi nghề; bãi bỏ 18 Điều đã chuyển sang Luật Nhà giáo.<br/>
+          8. <strong>Bộ GD&ĐT thống nhất quản lý cả GDNN</strong> (bỏ vai trò Bộ LĐTBXH) (Đ105); thúc đẩy <strong>AI & Chuyển đổi số</strong> (Đ19).
+        </div>
+        <div class="tip-box">
+          <strong>🗓️ Mốc hiệu lực riêng từ 01/07/2026 (6 nội dung):</strong><br/>
+          9. <strong>Bắt buộc cả THCS + Phổ cập MN 3–6 tuổi</strong> (Đ14); <strong>Chính phủ quy định miễn phí SGK</strong> (Đ32); <strong>Quỹ học bổng quốc gia</strong> trực thuộc Bộ GD&ĐT (K4a Đ85).<br/>
+          10. <strong>Phân cấp thẩm quyền lập trường mới</strong> (Chủ tịch UBND cấp xã lập trường MN, TH, THCS) (Đ52); K3 Đ6 (Thủ tướng duyệt Khung cơ cấu); K4 Đ44 (CSGD PT/NN/ĐH dạy GDTX).
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px; font-size:16px;">🔢 3. Bảng "Con số vàng" dễ ra thi</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Con số</th><th>Ý nghĩa chính xác</th><th>Điều</th></tr></thead>
+            <tbody>
+              <tr><td><strong>03 tháng – 06 tuổi</strong></td><td>Độ tuổi giáo dục mầm non (Nhà trẻ: 3 tháng–3 tuổi; Mẫu giáo: 3–6 tuổi)</td><td>Đ23, Đ26</td></tr>
+              <tr><td><strong>03 – 06 tuổi</strong></td><td>Độ tuổi phổ cập giáo dục mầm non (hiệu lực 01/07/2026)</td><td>Đ14</td></tr>
+              <tr><td><strong>5 – 4 – 3 năm</strong></td><td>Thời gian học: Tiểu học (5 năm), THCS (4 năm), THPT (3 năm)</td><td>Đ28</td></tr>
+              <tr><td><strong>6 – 11 – 15 tuổi</strong></td><td>Độ tuổi vào lớp 1 (6 tuổi), lớp 6 (11 tuổi), lớp 10 (15 tuổi)</td><td>Đ28</td></tr>
+              <tr><td><strong>Ít nhất 1/3</strong></td><td>Tỷ lệ nhà giáo đang giảng dạy cấp học tương ứng trong Hội đồng QG thẩm định chương trình</td><td>Đ25, Đ31</td></tr>
+              <tr><td><strong>20% – 5% – 3%</strong></td><td>Chi NSNN cho GD ≥20%, trong đó chi đầu tư ≥5% và chi GDĐH ≥3% tổng chi NSNN</td><td>Đ96</td></tr>
+              <tr><td><strong>02 năm</strong></td><td>Sau 02 năm tốt nghiệp, SV sư phạm không làm ngành GD phải bồi hoàn; hạn trả tối đa bằng thời gian học</td><td>Đ85</td></tr>
+              <tr><td><strong>Từ 02 nhà đầu tư</strong></td><td>Bắt buộc thành lập tổ chức kinh tế để lập trường tư thục (chuyển tiếp tối đa 12 tháng từ 01/01/2026)</td><td>Đ54, Đ2 L123</td></tr>
+              <tr><td><strong>06 tháng</strong></td><td>Hiệu trưởng báo cáo cơ quan quản lý việc kết thúc & bàn giao Hội đồng trường công lập MN/PT</td><td>Đ2 L123</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px; font-size:16px;">⚖️ 4. Bốn bảng so sánh nhanh tránh bẫy</h2>
+        <div class="table-wrap" style="margin-bottom:10px;">
+          <table>
+            <thead><tr><th colspan="2">Bảng A: Thẩm quyền thành lập / cho phép thành lập trường (Điều 52 mới - HL 01/07/2026)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Chủ tịch UBND cấp xã</strong></td><td>Trường MN, Tiểu học, THCS; trường nhiều cấp/nội trú/bán trú có cấp cao nhất là THCS</td></tr>
+              <tr><td><strong>Chủ tịch UBND cấp tỉnh</strong></td><td>THPT; nhiều cấp/nội trú/bán trú cao nhất THPT; Trung cấp, Trung học nghề; trường do ngoại giao/QT đề nghị</td></tr>
+              <tr><td><strong>Bộ trưởng Bộ GD&ĐT</strong></td><td>Trường dự bị đại học, trường cao đẳng, trường đại học, đại học</td></tr>
+              <tr><td><strong>Bộ trưởng QP / CA</strong></td><td>Bộ trưởng QP: MN, THPT, TC, CĐ thuộc BQP • Bộ trưởng CA: THPT, TC, CĐ thuộc BCA</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:10px;">
+          <table>
+            <thead><tr><th colspan="2">Bảng B: Văn bằng & Xác nhận tốt nghiệp mới (Điều 12, 34, 45)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Tiểu học & THCS</strong></td><td>KHÔNG cấp bằng — Hiệu trưởng / Người đứng đầu xác nhận học bạ hoàn thành chương trình</td></tr>
+              <tr><td><strong>THPT (thi đạt)</strong></td><td>Hiệu trưởng / Người đứng đầu cấp Bằng tốt nghiệp THPT (dạng giấy hoặc số)</td></tr>
+              <tr><td><strong>THPT (không thi / trượt)</strong></td><td>Hiệu trưởng / Người đứng đầu cấp Giấy chứng nhận hoàn thành chương trình GDPT</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:10px;">
+          <table>
+            <thead><tr><th colspan="2">Bảng C: Phân loại nhân sự Chương IV mới (Điều 66, 66a, 66b)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Nhà giáo (Đ66)</strong></td><td>4 nhóm: Cơ hữu (1 trường, theo Luật Nhà giáo) • Đồng cơ hữu (GDNN/ĐH công lập) • Hợp đồng toàn thời gian sau nghỉ hưu • Thỉnh giảng</td></tr>
+              <tr><td><strong>CBQL Giáo dục (Đ66a)</strong></td><td>Là <strong>công chức</strong>; nhà giáo điều động làm CBQLGD được bảo lưu phụ cấp</td></tr>
+              <tr><td><strong>CBQL CSGD (Đ66a)</strong></td><td>Công lập là <strong>viên chức quản lý</strong>; hưởng phụ cấp ưu đãi nghề</td></tr>
+              <tr><td><strong>Nhân sự hỗ trợ (Đ66b)</strong></td><td>Vị trí chuyên môn không phải nhà giáo & hỗ trợ; công lập hưởng phụ cấp ưu đãi nghề</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th colspan="2">Bảng D: Danh sách 18 Điều đã bãi bỏ từ 01/01/2026 (nhớ theo 5 cụm)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Cụm 1 (Chương I)</strong></td><td>Điều 18 (1 Điều)</td></tr>
+              <tr><td><strong>Cụm 2 (Chương III)</strong></td><td>Điều 49, 50, 51 (3 Điều)</td></tr>
+              <tr><td><strong>Cụm 3 (Chương IV)</strong></td><td>Điều 67, 68, 69, 70, 71, 72, 73 & Điều 75, 76, 77, 78 (11 Điều — chuyển sang Luật Nhà giáo)</td></tr>
+              <tr><td><strong>Cụm 4 (Chương VIII)</strong></td><td>Điều 111 (1 Điều)</td></tr>
+              <tr><td><strong>Cụm 5 (Chương IX)</strong></td><td>Điều 113, 115 (2 Điều) → <strong>Tổng cộng: 18 Điều đã bãi bỏ</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MINI AUDIO PLAYER -->
+  <div class="mini-player" id="miniPlayer">
+    <div class="mini-info" id="miniPlayerOpen">
+      <div class="mini-title" id="miniTitle">Điều 1. Phạm vi điều chỉnh</div>
+      <div class="mini-sub" id="miniSub">Đang phát • Chạm để mở</div>
+    </div>
+    <div class="row" style="gap:6px;">
+      <button class="btn btn-sm btn-teal" id="miniPlayBtn">⏸</button>
+      <button class="btn btn-sm" id="miniNextBtn" style="background:rgba(255,255,255,0.16); color:#fff; border:none;">⏭</button>
+      <button class="btn btn-sm" id="miniStopBtn" style="background:rgba(220,38,38,0.88); color:#fff; border:none;">✕</button>
+    </div>
+  </div>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="mobile-nav">
+    <button class="nav-btn active" data-tab="study"><span class="nav-ico">📖</span><span>Sổ tay</span></button>
+    <button class="nav-btn" data-tab="audio"><span class="nav-ico">🎧</span><span>Nghe</span></button>
+    <button class="nav-btn" data-tab="flashcard"><span class="nav-ico">🃏</span><span>Thẻ</span></button>
+    <button class="nav-btn" data-tab="quiz"><span class="nav-ico">🎯</span><span>Thi</span></button>
+    <button class="nav-btn" data-tab="cheatsheet"><span class="nav-ico">🧠</span><span>Mẹo</span></button>
+  </nav>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. DỮ LIỆU 9 CHƯƠNG & TOÀN BỘ 118 MỤC (100 HIỆU LỰC + 18 BÃI BỎ)
+      // =========================================================================
+      const CHAPTERS = [
+        { id: 1, roman: 'I', title: 'Những quy định chung', range: 'Điều 1–22' },
+        { id: 2, roman: 'II', title: 'Hệ thống giáo dục quốc dân', range: 'Điều 23–46' },
+        { id: 3, roman: 'III', title: 'Nhà trường, trường chuyên biệt và CSGD khác', range: 'Điều 47–65' },
+        { id: 4, roman: 'IV', title: 'Nhà giáo, CBQL, nhân sự hỗ trợ & khác', range: 'Điều 66–79' },
+        { id: 5, roman: 'V', title: 'Người học', range: 'Điều 80–88' },
+        { id: 6, roman: 'VI', title: 'Trách nhiệm nhà trường, gia đình và xã hội', range: 'Điều 89–94' },
+        { id: 7, roman: 'VII', title: 'Đầu tư và tài chính trong giáo dục', range: 'Điều 95–103' },
+        { id: 8, roman: 'VIII', title: 'Quản lý nhà nước về giáo dục', range: 'Điều 104–112' },
+        { id: 9, roman: 'IX', title: 'Điều khoản thi hành', range: 'Điều 113–115 & L123' }
+      ];
+
+      function mkRep(num, chuong) {
+        return {
+          id: 'd' + num, soDieu: 'Điều ' + num, chuong: chuong, ten: '(Đã bãi bỏ từ 01/01/2026)',
+          status: 'repealed', tomTat: 'Điều ' + num + ' đã bị bãi bỏ theo Luật số 123/2025/QH15.',
+          noiDung: ['Điều này đã được bãi bỏ theo quy định tại điểm đ khoản 31 Điều 1 Luật số 123/2025/QH15, có hiệu lực từ ngày 01/01/2026.']
+        };
+      }
+
+      const ARTICLES = [
+        // --- CHƯƠNG I (Điều 1 - 22) ---
+        { id: 'd1', soDieu: 'Điều 1', chuong: 1, ten: 'Phạm vi điều chỉnh', status: 'active',
+          tomTat: 'Quy định hệ thống GDQD, CSGD, nhà giáo, người học, QLNN về GD và quyền, trách nhiệm liên quan.',
+          noiDung: ['Quy định về [[hệ thống giáo dục quốc dân]]; [[cơ sở giáo dục]], nhà giáo, người học; [[quản lý nhà nước]] về giáo dục; quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan.'] },
+        { id: 'd2', soDieu: 'Điều 2', chuong: 1, ten: 'Mục tiêu giáo dục', status: 'active',
+          tomTat: 'Phát triển toàn diện con người VN; nâng cao dân trí, phát triển nhân lực, bồi dưỡng nhân tài.',
+          noiDung: ['Phát triển toàn diện con người VN có [[đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp]]; phẩm chất, năng lực, ý thức công dân; lòng yêu nước, độc lập dân tộc & CNXH; [[nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài]].'] },
+        { id: 'd3', soDieu: 'Điều 3', chuong: 1, ten: 'Tính chất, nguyên lý giáo dục', status: 'active',
+          tomTat: 'Nền GD XHCN tính nhân dân, dân tộc, khoa học, hiện đại; nguyên lý học đi đôi với hành.',
+          noiDung: ['1. Nền GD VN là nền GD XHCN có tính [[nhân dân, dân tộc, khoa học, hiện đại]], lấy [[CN Mác - Lênin và tư tưởng Hồ Chí Minh]] làm nền tảng.', '2. Nguyên lý: [[học đi đôi với hành]], lý luận gắn liền thực tiễn, giáo dục nhà trường kết hợp với [[gia đình và xã hội]].'] },
+        { id: 'd4', soDieu: 'Điều 4', chuong: 1, ten: 'Phát triển giáo dục', status: 'active',
+          tomTat: 'Phát triển giáo dục là quốc sách hàng đầu; xây dựng hệ thống giáo dục mở, học tập suốt đời.',
+          noiDung: ['1. Phát triển giáo dục là [[quốc sách hàng đầu]].', '2. Gắn nhu cầu phát triển KT-XH, KHCN, QP-AN; thực hiện [[chuẩn hóa, hiện đại hóa, xã hội hóa]]; kết hợp giữa đào tạo và sử dụng.', '3. Phát triển hệ thống [[giáo dục mở]], xây dựng xã hội học tập, [[học tập suốt đời]].'] },
+        { id: 'd5', soDieu: 'Điều 5', chuong: 1, ten: 'Giải thích từ ngữ', status: 'amended',
+          tomTat: 'Định nghĩa 12 khái niệm cốt lõi (sửa khái niệm Nhà đầu tư theo pháp luật về đầu tư).',
+          noiDung: ['1. [[GD chính quy]]: theo khóa học, được cấp văn bằng.', '2. [[GD thường xuyên]]: linh hoạt hình thức, thời gian, đáp ứng học tập suốt đời.', '3. Kiểm định CLGD; 4. Niên chế (theo năm học); 5. Tín chỉ; 6. Mô-đun; 7. Chuẩn đầu ra.', '8. [[Phổ cập GD]]: mọi công dân trong độ tuổi được học đạt trình độ nhất định.', '9. [[GD bắt buộc]]: mọi công dân trong độ tuổi bắt buộc phải học đạt trình độ tối thiểu.', '10. Khối lượng kiến thức văn hóa THPT; 11. [[Nhà đầu tư]] (vốn ngoài NSNN theo pháp luật về đầu tư); 12. Cơ sở giáo dục (nhà trường & CSGD khác).'] },
+        { id: 'd6', soDieu: 'Điều 6', chuong: 1, ten: 'Hệ thống giáo dục quốc dân', status: 'amended', hl: '01/07/2026',
+          tomTat: 'Hệ thống GD mở gồm 4 bậc, bổ sung Trung học nghề; Thủ tướng duyệt Khung cơ cấu (K3 HL 01/07/2026).',
+          noiDung: ['1. Hệ thống giáo dục mở, liên thông gồm [[GD chính quy]] và [[GD thường xuyên]].', '2. Cấp học, trình độ: a) Mầm non (nhà trẻ, mẫu giáo); b) Phổ thông (tiểu học, THCS, THPT); c) GDNN (sơ cấp, [[trung học nghề]], trung cấp, cao đẳng, nghề khác); d) GDĐH ([[đại học và sau đại học]]).', '3. [[Thủ tướng Chính phủ]] phê duyệt Khung cơ cấu hệ thống GDQD & Khung trình độ QG VN, quy định ngành đặc thù nghệ thuật, TDTT (HL 01/07/2026).', '4. [[Bộ trưởng Bộ GD&ĐT]] quy định ngưỡng đầu vào CĐ, ĐH ngành [[đào tạo giáo viên]] và lĩnh vực [[sức khỏe]].'] },
+        { id: 'd7', soDieu: 'Điều 7', chuong: 1, ten: 'Yêu cầu về nội dung, phương pháp giáo dục', status: 'active',
+          tomTat: 'Nội dung cơ bản, toàn diện, hiện đại; phương pháp khoa học, phát huy chủ động, sáng tạo.',
+          noiDung: ['1. Nội dung: bảo đảm tính [[cơ bản, toàn diện, thiết thực, hiện đại, có hệ thống]] và cập nhật thường xuyên; coi trọng đạo đức, ý thức công dân.', '2. Phương pháp: [[khoa học]], phát huy tính tích cực, tự giác, chủ động, sáng tạo; bồi dưỡng năng lực tự học và hợp tác.'] },
+        { id: 'd8', soDieu: 'Điều 8', chuong: 1, ten: 'Chương trình giáo dục', status: 'amended',
+          tomTat: 'Cụ thể hóa thành SGK (phổ thông), giáo trình (GDNN, ĐH); công nhận chuyển đổi tín chỉ, mô-đun.',
+          noiDung: ['1. Thể hiện mục tiêu, chuẩn kiến thức kỹ năng, phẩm chất năng lực, phương pháp và đánh giá.', '2. Bảo đảm khoa học, thực tiễn, kế thừa, liên thông, phân luồng, bình đẳng giới, hội nhập.', '3. Cụ thể hóa thành [[sách giáo khoa]] (GDPT); [[giáo trình, tài liệu]] (GDNN, GDĐH).', '4. Thực hiện theo năm học (MN, PT); niên chế/mô-đun/tín chỉ (GDNN, ĐH); công nhận giá trị chuyển đổi.', '5. [[Bộ trưởng Bộ GD&ĐT]] quy định thực hiện và công nhận chuyển đổi kết quả học tập.'] },
+        { id: 'd9', soDieu: 'Điều 9', chuong: 1, ten: 'Hướng nghiệp và phân luồng trong giáo dục', status: 'amended',
+          tomTat: 'Phân luồng sau THCS, THPT, trung học nghề; Bộ trưởng GD&ĐT quy định chi tiết.',
+          noiDung: ['1. [[Hướng nghiệp]]: biện pháp trong và ngoài CSGD giúp HS có kiến thức nghề nghiệp, lựa chọn phù hợp sở trường và nhu cầu xã hội.', '2. [[Phân luồng]]: tổ chức trên cơ sở hướng nghiệp sau khi hoàn thành [[THCS, THPT, trung học nghề]] và tương đương.', '3. [[Bộ trưởng Bộ GD&ĐT]] quy định chi tiết hướng nghiệp và phân luồng.'] },
+        { id: 'd10', soDieu: 'Điều 10', chuong: 1, ten: 'Liên thông trong giáo dục', status: 'amended',
+          tomTat: 'Sử dụng kết quả đã có để học tiếp, không phải học lại kiến thức kỹ năng đã tích lũy.',
+          noiDung: ['1. Sử dụng kết quả học tập đã có để học tiếp cấp/trình độ khác giữa GDPT, GDNN và GDĐH.', '2. Thiết kế kế thừa, tích hợp dựa trên chuẩn đầu ra; người học [[không phải học lại]] kiến thức, kỹ năng đã tích lũy.', '3. (Đã bãi bỏ).'] },
+        { id: 'd11', soDieu: 'Điều 11', chuong: 1, ten: 'Ngôn ngữ, chữ viết dùng trong cơ sở giáo dục', status: 'active',
+          tomTat: 'Tiếng Việt là ngôn ngữ chính thức; tạo điều kiện học tiếng DTTS, ngôn ngữ ký hiệu, chữ nổi Braille.',
+          noiDung: ['1. [[Tiếng Việt]] là ngôn ngữ chính thức; [[Chính phủ]] quy định dạy và học bằng tiếng nước ngoài.', '2. Tạo điều kiện học tiếng nói, chữ viết DTTS; người khuyết tật học bằng [[ngôn ngữ ký hiệu]] và [[chữ nổi Braille]].', '3. Ngoại ngữ là ngôn ngữ phổ biến trong giao dịch quốc tế, dạy liên tục, hiệu quả.'] },
+        { id: 'd12', soDieu: 'Điều 12', chuong: 1, ten: 'Văn bằng, chứng chỉ', status: 'amended',
+          tomTat: 'Văn bằng giấy hoặc số từ cấp THPT, trung học nghề trở lên (bỏ bằng THCS); giá trị pháp lý như nhau.',
+          noiDung: ['1. Văn bằng dạng [[giấy hoặc số]] cấp khi tốt nghiệp THPT, hoàn thành GDNN, GDĐH (đã bỏ bằng THCS).', '2. Gồm: bằng [[tốt nghiệp THPT]], [[trung học nghề]], trung cấp, cao đẳng, cử nhân, thạc sĩ, tiến sĩ, văn bằng chuyên sâu đặc thù.', '3. Chứng chỉ dạng giấy hoặc số xác nhận kết quả bồi dưỡng hoặc dự thi.', '4. Văn bằng, chứng chỉ thuộc các loại hình/hình thức có [[giá trị pháp lý như nhau]].', '5. [[Bộ trưởng Bộ GD&ĐT]] quy định cụ thể quản lý và công nhận chứng chỉ.'] },
+        { id: 'd13', soDieu: 'Điều 13', chuong: 1, ten: 'Quyền và nghĩa vụ học tập của công dân', status: 'active',
+          tomTat: 'Học tập là quyền và nghĩa vụ, bình đẳng cơ hội; ưu tiên trẻ hoàn cảnh đặc biệt, khuyết tật, hộ nghèo.',
+          noiDung: ['1. Học tập là [[quyền và nghĩa vụ]] của công dân; mọi công dân bình đẳng về cơ hội học tập.', '2. Nhà nước thực hiện công bằng xã hội, môi trường an toàn, giáo dục hòa nhập.', '3. Ưu tiên trẻ em hoàn cảnh đặc biệt, người khuyết tật, hộ nghèo và [[hộ cận nghèo]].'] },
+        { id: 'd14', soDieu: 'Điều 14', chuong: 1, ten: 'Phổ cập giáo dục và giáo dục bắt buộc', status: 'amended', hl: '01/07/2026',
+          tomTat: 'Giáo dục tiểu học & THCS là bắt buộc; phổ cập mầm non cho trẻ 03–06 tuổi (HL 01/07/2026).',
+          noiDung: ['1. [[Giáo dục tiểu học và giáo dục THCS]] là [[giáo dục bắt buộc]]. Nhà nước thực hiện [[phổ cập GDMN cho trẻ từ 03 tuổi đến 06 tuổi]].', '2. Nhà nước chịu trách nhiệm thực hiện GD bắt buộc và bảo đảm điều kiện phổ cập.', '3. Công dân trong độ tuổi có nghĩa vụ học tập; 4. Gia đình, người giám hộ có trách nhiệm tạo điều kiện.', '5. [[Chính phủ]] quy định chi tiết khoản 1 và khoản 2.'] },
+        { id: 'd15', soDieu: 'Điều 15', chuong: 1, ten: 'Giáo dục hòa nhập', status: 'active',
+          tomTat: 'Phương thức đáp ứng nhu cầu khác nhau, tôn trọng đa dạng, hỗ trợ trẻ hoàn cảnh đặc biệt & khuyết tật.',
+          noiDung: ['1. Đáp ứng nhu cầu, khả năng khác nhau; bảo đảm bình đẳng, tôn trọng sự đa dạng, không phân biệt đối xử.', '2. Nhà nước có chính sách hỗ trợ trẻ hoàn cảnh đặc biệt và người khuyết tật.'] },
+        { id: 'd16', soDieu: 'Điều 16', chuong: 1, ten: 'Xã hội hóa sự nghiệp giáo dục', status: 'active',
+          tomTat: 'Sự nghiệp của Nhà nước và toàn dân; Nhà nước giữ vai trò chủ đạo, khuyến khích dân lập, tư thục.',
+          noiDung: ['1. Phát triển GD, xây dựng xã hội học tập là sự nghiệp của Nhà nước và toàn dân.', '2. Nhà nước giữ [[vai trò chủ đạo]], đa dạng hóa loại hình, khuyến khích dân lập, tư thục chất lượng cao.', '3. Tổ chức, gia đình, cá nhân phối hợp; 4. Khen thưởng tổ chức, cá nhân có thành tích.'] },
+        { id: 'd17', soDieu: 'Điều 17', chuong: 1, ten: 'Đầu tư cho giáo dục', status: 'active',
+          tomTat: 'Đầu tư phát triển, kinh doanh có điều kiện, được ưu đãi; NSNN giữ vai trò chủ đạo.',
+          noiDung: ['1. Đầu tư cho GD là [[đầu tư phát triển]], ngành nghề đầu tư kinh doanh có điều kiện, được ưu đãi.', '2. Ưu tiên phổ cập, miền núi, hải đảo, DTTS, vùng ĐBKK, [[địa bàn có khu công nghiệp]].', '3. [[Ngân sách nhà nước]] giữ vai trò chủ đạo trong tổng nguồn lực đầu tư.'] },
+        mkRep(18, 1),
+        { id: 'd19', soDieu: 'Điều 19', chuong: 1, ten: 'Hoạt động khoa học, công nghệ và đổi mới sáng tạo', status: 'amended',
+          tomTat: 'Chuyển đổi số toàn diện, CSDL quốc gia về GD&ĐT và thúc đẩy ứng dụng trí tuệ nhân tạo (AI) có kiểm soát.',
+          noiDung: ['1. Hoạt động KHCN và đổi mới sáng tạo là nhiệm vụ của CSGD.', '2. Tự triển khai hoặc phối hợp tổ chức KHCN, cơ sở sản xuất kinh doanh.', '3. Khuyến khích NCKH, ứng dụng công nghệ, [[trí tuệ nhân tạo (AI) có kiểm soát]].', '4. Đầu tư [[chuyển đổi số toàn diện]], hạ tầng số, [[CSDL quốc gia về GD&ĐT]].', '5. Ưu tiên đầu tư hạ tầng thúc đẩy nghiên cứu, ứng dụng AI; 6. Chính phủ quy định chi tiết.'] },
+        { id: 'd20', soDieu: 'Điều 20', chuong: 1, ten: 'Không truyền bá tôn giáo trong cơ sở giáo dục', status: 'active',
+          tomTat: 'Không truyền bá tôn giáo, tiến hành lễ nghi tôn giáo trong CSGD quốc dân và trường cơ quan NN, LLVT.',
+          noiDung: ['[[Không truyền bá tôn giáo]], tiến hành các lễ nghi tôn giáo trong CSGD thuộc hệ thống GDQD, cơ quan nhà nước, tổ chức chính trị, CT-XH và lực lượng vũ trang.'] },
+        { id: 'd21', soDieu: 'Điều 21', chuong: 1, ten: 'Cấm lợi dụng hoạt động giáo dục', status: 'active',
+          tomTat: 'Cấm lợi dụng GD để xuyên tạc, chống phá, truyền bá mê tín, lôi kéo tệ nạn hoặc vụ lợi.',
+          noiDung: ['1. Cấm lợi dụng để xuyên tạc, chống lại Nhà nước, chia rẽ đoàn kết, kích động bạo lực, mê tín, tệ nạn xã hội.', '2. Cấm lợi dụng hoạt động giáo dục vì [[mục đích vụ lợi]].'] },
+        { id: 'd22', soDieu: 'Điều 22', chuong: 1, ten: 'Các hành vi bị nghiêm cấm trong cơ sở giáo dục', status: 'active',
+          tomTat: '6 hành vi cấm: xúc phạm/xâm phạm thân thể, xuyên tạc, gian lận, thuốc lá/rượu bia, ép học thêm, ép đóng góp.',
+          noiDung: ['1. [[Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể]] nhà giáo, cán bộ, người lao động và người học.', '2. Xuyên tạc nội dung giáo dục; 3. [[Gian lận]] học tập, kiểm tra, thi, tuyển sinh.', '4. Hút thuốc; uống rượu, bia; gây rối an ninh, trật tự.', '5. [[Ép buộc học sinh học thêm để thu tiền]].', '6. Lợi dụng tài trợ, ủng hộ để [[ép buộc đóng góp]] tiền hoặc hiện vật.'] },
+
+        // --- CHƯƠNG II (Điều 23 - 46) ---
+        { id: 'd23', soDieu: 'Điều 23', chuong: 2, ten: 'Vị trí, vai trò và mục tiêu của giáo dục mầm non', status: 'active',
+          tomTat: 'Cấp học đầu tiên nuôi dưỡng, chăm sóc, giáo dục trẻ từ 03 tháng đến 06 tuổi, chuẩn bị vào lớp 1.',
+          noiDung: ['1. Là [[cấp học đầu tiên]] trong hệ thống GDQD, nuôi dưỡng, chăm sóc, giáo dục trẻ từ [[03 tháng tuổi đến 06 tuổi]].', '2. Phát triển toàn diện thể chất, tình cảm, trí tuệ, thẩm mỹ, chuẩn bị vào lớp một.'] },
+        { id: 'd24', soDieu: 'Điều 24', chuong: 2, ten: 'Yêu cầu về nội dung, phương pháp giáo dục mầm non', status: 'active',
+          tomTat: 'Hài hòa bảo vệ, chăm sóc, nuôi dưỡng, giáo dục; nhà trẻ kích thích giác quan, mẫu giáo trải nghiệm khám phá.',
+          noiDung: ['1. Nội dung hài hòa giữa bảo vệ, chăm sóc, nuôi dưỡng với giáo dục; tôn trọng khác biệt; liên thông tiểu học.', '2. Phương pháp: a) [[Nhà trẻ]]: vui chơi, gắn bó người lớn, kích thích giác quan; b) [[Mẫu giáo]]: vui chơi, trải nghiệm, tìm tòi, khám phá.'] },
+        { id: 'd25', soDieu: 'Điều 25', chuong: 2, ten: 'Chương trình giáo dục mầm non', status: 'amended',
+          tomTat: 'Thống nhất toàn quốc, thực hiện linh hoạt; Hội đồng QG thẩm định có ít nhất 1/3 giáo viên đang dạy mầm non.',
+          noiDung: ['1. a) Thể hiện mục tiêu; b) Yêu cầu cần đạt [[phẩm chất và năng lực]] sau nhà trẻ & mẫu giáo; c) Thống nhất toàn quốc, thực hiện linh hoạt.', '2. Hội đồng QG thẩm định do Bộ trưởng GD&ĐT lập, có [[ít nhất 1/3]] tổng số thành viên là nhà giáo đang dạy GDMN.', '3. [[Bộ trưởng Bộ GD&ĐT]] ban hành chương trình & quy định tiêu chuẩn đồ chơi, học liệu.'] },
+        { id: 'd26', soDieu: 'Điều 26', chuong: 2, ten: 'Cơ sở giáo dục mầm non', status: 'active',
+          tomTat: '3 loại: Nhà trẻ (3 tháng–3 tuổi), Trường mẫu giáo (3–6 tuổi), Trường mầm non (3 tháng–6 tuổi).',
+          noiDung: ['1. Nhà trẻ, nhóm trẻ độc lập: trẻ từ [[03 tháng tuổi đến 03 tuổi]].', '2. Trường mẫu giáo, lớp mẫu giáo độc lập: trẻ từ [[03 tuổi đến 06 tuổi]].', '3. Trường mầm non, lớp mầm non độc lập: kết hợp, trẻ từ [[03 tháng tuổi đến 06 tuổi]].'] },
+        { id: 'd27', soDieu: 'Điều 27', chuong: 2, ten: 'Chính sách phát triển giáo dục mầm non', status: 'active',
+          tomTat: 'Ưu tiên miền núi, hải đảo, DTTS, ĐBKK, KCN; khuyến khích đầu tư xã hội.',
+          noiDung: ['1. Ưu tiên phát triển GDMN ở miền núi, hải đảo, DTTS, ĐBKK, [[địa bàn có khu công nghiệp]].', '2. Khuyến khích tổ chức, cá nhân đầu tư; 3. Chính phủ quy định chi tiết.'] },
+        { id: 'd28', soDieu: 'Điều 28', chuong: 2, ten: 'Cấp học và độ tuổi của giáo dục phổ thông', status: 'amended',
+          tomTat: 'Tiểu học 5 năm (6 tuổi), THCS 4 năm (11 tuổi), THPT 3 năm (15 tuổi); chia 2 giai đoạn cơ bản & định hướng nghề.',
+          noiDung: ['1. a) Tiểu học: [[05 năm]] (lớp 1–5, [[06 tuổi]]); b) THCS: [[04 năm]] (lớp 6–9, [[11 tuổi]]); c) THPT: [[03 năm]] (lớp 10–12, hoàn thành THCS, [[15 tuổi]]).', '2. (Đã bãi bỏ).', '3. Chia 2 giai đoạn: [[GD cơ bản]] (Tiểu học + THCS) và [[GD định hướng nghề nghiệp]] (THPT).', '4. Bộ trưởng GD&ĐT quy định tiếng Việt trẻ DTTS, văn hóa THPT trong GDNN, vượt lớp/khác tuổi.'] },
+        { id: 'd29', soDieu: 'Điều 29', chuong: 2, ten: 'Mục tiêu của giáo dục phổ thông', status: 'active',
+          tomTat: 'Phát triển toàn diện, hình thành nhân cách và trách nhiệm công dân; quy định mục tiêu riêng 3 cấp.',
+          noiDung: ['1. Phát triển toàn diện đạo đức, trí tuệ, thể chất, thẩm mỹ, kỹ năng cơ bản, sáng tạo.', '2. Tiểu học: cơ sở ban đầu; 3. THCS: học vấn phổ thông nền tảng, hiểu biết tối thiểu kỹ thuật & hướng nghiệp; 4. THPT: hoàn thiện học vấn phổ thông, lựa chọn hướng phát triển.'] },
+        { id: 'd30', soDieu: 'Điều 30', chuong: 2, ten: 'Yêu cầu về nội dung, phương pháp giáo dục phổ thông', status: 'active',
+          tomTat: 'Nội dung phổ thông, cơ bản, toàn diện, hướng nghiệp; phương pháp tích cực, tự học, ứng dụng CNTT.',
+          noiDung: ['1. Bảo đảm tính phổ thông, cơ bản, toàn diện, hướng nghiệp, hệ thống.', '2. a) Tiểu học (nghe nói đọc viết tính toán); b) THCS (Toán, Văn, Sử, KHTN, KHXH, Tin, Ngoại ngữ); c) THPT (chuẩn cơ bản + nâng cao theo nguyện vọng).', '3. Phương pháp tích cực, tự học, hợp tác, tư duy độc lập, ứng dụng CNTT.'] },
+        { id: 'd31', soDieu: 'Điều 31', chuong: 2, ten: 'Chương trình giáo dục phổ thông', status: 'amended',
+          tomTat: 'Thống nhất toàn quốc, thực nghiệm trước ban hành; Hội đồng QG thẩm định ít nhất 1/3 giáo viên cấp tương ứng.',
+          noiDung: ['1. a-đ: Mục tiêu, phẩm chất năng lực, nội dung bắt buộc, thống nhất toàn quốc, lấy ý kiến rộng rãi & [[thực nghiệm]] trước khi ban hành.', '2. Hội đồng QG thẩm định do Bộ trưởng GD&ĐT lập, có [[ít nhất 1/3]] là nhà giáo đang dạy cấp học tương ứng.', '3. [[Bộ trưởng Bộ GD&ĐT]] chịu trách nhiệm chất lượng và ban hành chương trình GDPT.'] },
+        { id: 'd32', soDieu: 'Điều 32', chuong: 2, ten: 'Sách giáo khoa GDPT và tài liệu giáo dục địa phương', status: 'amended', hl: '01/07/2026',
+          tomTat: 'Một bộ SGK thống nhất toàn quốc; Chính phủ quy định miễn phí SGK (HL 01/07/2026); Chủ tịch tỉnh duyệt tài liệu GDĐP.',
+          noiDung: ['1. SGK: a) Sách in, chữ nổi Braille, sách điện tử; b) [[Chính phủ]] quy định [[miễn phí SGK]] cho học sinh (HL 01/07/2026); [[Bộ trưởng GD&ĐT]] quyết định [[một bộ SGK sử dụng thống nhất toàn quốc]]; c-d) Hội đồng QG thẩm định, Bộ trưởng GD&ĐT phê duyệt.', '2. Tài liệu GD địa phương: a) Cơ quan chuyên môn UBND tỉnh biên soạn; b) [[Chủ tịch UBND cấp tỉnh]] lập Hội đồng thẩm định; c) [[Chủ tịch UBND cấp tỉnh]] phê duyệt; d) Bộ trưởng GD&ĐT quy định tiêu chuẩn, quy trình.'] },
+        { id: 'd33', soDieu: 'Điều 33', chuong: 2, ten: 'Cơ sở giáo dục phổ thông', status: 'active',
+          tomTat: '4 loại trường: Tiểu học, THCS, THPT và Trường phổ thông có nhiều cấp học.',
+          noiDung: ['1. Trường tiểu học; 2. Trường trung học cơ sở; 3. Trường trung học phổ thông; 4. [[Trường phổ thông có nhiều cấp học]].'] },
+        { id: 'd34', soDieu: 'Điều 34', chuong: 2, ten: 'Xác nhận hoàn thành TH, THCS, THPT & cấp bằng THPT', status: 'amended',
+          tomTat: 'Hiệu trưởng xác nhận học bạ TH & THCS; thi đạt THPT được Hiệu trưởng cấp bằng THPT (không thi/trượt cấp giấy CN).',
+          noiDung: ['1. Học hết tiểu học, THCS đủ điều kiện được [[hiệu trưởng nhà trường xác nhận học bạ]] hoàn thành chương trình (không cấp bằng THCS).', '2. Học hết THPT dự thi đạt yêu cầu được [[hiệu trưởng nhà trường cấp bằng tốt nghiệp THPT]]. Không dự thi hoặc không đạt được cấp [[giấy chứng nhận hoàn thành chương trình GDPT]].'] },
+        { id: 'd35', soDieu: 'Điều 35', chuong: 2, ten: 'Các cấp học, trình độ đào tạo của giáo dục nghề nghiệp', status: 'amended',
+          tomTat: 'Sơ cấp; Trung học nghề (cùng cấp học THPT, từ THCS); Trung cấp & Cao đẳng (từ THPT/trung học nghề).',
+          noiDung: ['1. Trình độ sơ cấp và chương trình đào tạo nghề khác.', '2. [[Giáo dục trung học nghề]] dành cho người hoàn thành THCS; [[cùng cấp học với GD THPT]].', '3. Trung cấp, cao đẳng cho người tốt nghiệp THPT, trung học nghề trở lên (ngành đặc thù nghệ thuật, TDTT theo Thủ tướng).'] },
+        { id: 'd36', soDieu: 'Điều 36', chuong: 2, ten: 'Mục tiêu của giáo dục nghề nghiệp', status: 'active',
+          tomTat: 'Đào tạo nhân lực trực tiếp cho sản xuất, kinh doanh, dịch vụ, có năng lực hành nghề.',
+          noiDung: ['Đào tạo nhân lực trực tiếp cho [[sản xuất, kinh doanh và dịch vụ]], có năng lực hành nghề, đạo đức, sức khỏe, nâng cao năng suất lao động, tìm hoặc tự tạo việc làm.'] },
+        { id: 'd37', soDieu: 'Điều 37', chuong: 2, ten: 'Tổ chức và hoạt động giáo dục nghề nghiệp', status: 'active',
+          tomTat: 'Thực hiện theo Luật Giáo dục và Luật Giáo dục nghề nghiệp.',
+          noiDung: ['Thực hiện theo quy định của Luật này và [[Luật Giáo dục nghề nghiệp]].'] },
+        { id: 'd38', soDieu: 'Điều 38', chuong: 2, ten: 'Các trình độ đào tạo của giáo dục đại học', status: 'amended',
+          tomTat: 'Đại học (từ THPT/trung học nghề); Sau ĐH (Thạc sĩ từ ĐH; Tiến sĩ từ ThS hoặc ĐH); Bộ trưởng GD&ĐT quy định liên thông.',
+          noiDung: ['1. Trình độ đại học: cho người tốt nghiệp [[THPT, trung học nghề]] hoặc tương đương trở lên.', '2. Sau đại học: a) [[Thạc sĩ]] (từ ĐH); b) [[Tiến sĩ]] (từ ThS hoặc từ ĐH trở lên).', '3. [[Bộ trưởng Bộ GD&ĐT]] quy định học liên thông giữa trung học nghề, trung cấp, cao đẳng và đại học.'] },
+        { id: 'd39', soDieu: 'Điều 39', chuong: 2, ten: 'Mục tiêu của giáo dục đại học', status: 'active',
+          tomTat: 'Đào tạo nhân lực trình độ cao, bồi dưỡng nhân tài, NCKH, tinh thần lập nghiệp, phục vụ Nhân dân.',
+          noiDung: ['1. Đào tạo [[nhân lực trình độ cao]], nâng cao dân trí, bồi dưỡng nhân tài, nghiên cứu KHCN.', '2. Phát triển toàn diện đức, trí, thể, mỹ; tinh thần lập nghiệp, ý thức phục vụ Nhân dân.'] },
+        { id: 'd40', soDieu: 'Điều 40', chuong: 2, ten: 'Tổ chức và hoạt động giáo dục đại học', status: 'active',
+          tomTat: 'Thực hiện theo Luật Giáo dục và Luật Giáo dục đại học.',
+          noiDung: ['Thực hiện theo quy định của Luật này và [[Luật Giáo dục đại học]].'] },
+        { id: 'd41', soDieu: 'Điều 41', chuong: 2, ten: 'Mục tiêu của giáo dục thường xuyên', status: 'active',
+          tomTat: 'Tạo điều kiện vừa làm vừa học, học liên tục, học tập suốt đời, xây dựng xã hội học tập.',
+          noiDung: ['Tạo điều kiện cho mọi người [[vừa làm vừa học, học liên tục, học tập suốt đời]], nâng cao học vấn, nghiệp vụ, góp phần xây dựng xã hội học tập.'] },
+        { id: 'd42', soDieu: 'Điều 42', chuong: 2, ten: 'Nhiệm vụ của giáo dục thường xuyên', status: 'active',
+          tomTat: 'Thực hiện xóa mù chữ; đào tạo, bồi dưỡng nâng cao năng lực làm việc và trình độ học vấn.',
+          noiDung: ['1. Thực hiện [[xóa mù chữ]] cho người trong độ tuổi.', '2. Đào tạo, bồi dưỡng nâng cao năng lực làm việc, cập nhật kiến thức kỹ năng, nâng cao học vấn.'] },
+        { id: 'd43', soDieu: 'Điều 43', chuong: 2, ten: 'Chương trình, hình thức, nội dung, phương pháp GDTX', status: 'amended',
+          tomTat: '4 chương trình (bổ sung THCS) & 4 hình thức (vừa làm vừa học, từ xa, tự học, khác).',
+          noiDung: ['1. Chương trình: a) Xóa mù chữ; b) Cập nhật kiến thức, chuyển giao công nghệ; c) Nâng cao năng lực nghề nghiệp; d) [[Chương trình GD THCS]] và chương trình cấp văn bằng GDQD.', '2. Hình thức: a) [[Vừa làm vừa học]]; b) [[Học từ xa]]; c) Tự học, tự học có hướng dẫn; d) Hình thức khác.', '3–5. Nội dung thiết thực; phương pháp phát huy tự học; [[Bộ trưởng Bộ GD&ĐT]] quy định chi tiết.'] },
+        { id: 'd44', soDieu: 'Điều 44', chuong: 2, ten: 'Cơ sở giáo dục thường xuyên', status: 'amended', hl: '01/07/2026',
+          tomTat: '4 loại trung tâm GDTX; CSGD PT/NN/ĐH thực hiện GDTX theo Bộ trưởng GD&ĐT (K4 HL 01/07/2026).',
+          noiDung: ['1. Thực hiện tại cơ sở GDTX, CSGD khác, nơi làm việc, cộng đồng, truyền thông.', '2. 4 loại trung tâm: a) TT GDTX; b) TT GDNN-GDTX; c) [[TT học tập cộng đồng]]; d) TT khác.', '3. Phạm vi chương trình của từng loại trung tâm.', '4. CSGD PT, GDNN, GDĐH thực hiện chương trình GDTX theo [[Bộ trưởng Bộ GD&ĐT]] (HL 01/07/2026); 5. (Đã bãi bỏ).'] },
+        { id: 'd45', soDieu: 'Điều 45', chuong: 2, ten: 'Đánh giá, công nhận kết quả học tập GDTX', status: 'amended',
+          tomTat: 'Người đứng đầu xác nhận học bạ THCS, cấp bằng THPT (nếu đạt) hoặc giấy CN hoàn thành.',
+          noiDung: ['1. Công nhận hoàn thành xóa mù chữ.', '2. [[Người đứng đầu]] CSGD xác nhận học bạ hoàn thành THCS.', '3. Thi đạt THPT được [[người đứng đầu]] cấp bằng tốt nghiệp THPT; không thi/không đạt cấp giấy chứng nhận hoàn thành.', '4. Cấp bằng theo Khung trình độ QG; 5. Cấp chứng chỉ khóa bồi dưỡng.'] },
+        { id: 'd46', soDieu: 'Điều 46', chuong: 2, ten: 'Chính sách phát triển giáo dục thường xuyên', status: 'active',
+          tomTat: 'Thúc đẩy học tập người lớn; cơ quan tạo điều kiện CBCCVC học suốt đời; phối hợp học liệu.',
+          noiDung: ['1. Đầu tư phát triển GDTX, học tập của người lớn; khuyến khích cung ứng dịch vụ.', '2. Cơ quan, tổ chức tạo điều kiện cho CBCCVC, người lao động học tập suốt đời.', '3. CSGD nghề nghiệp, ĐH cung cấp học liệu; cơ sở đào tạo nhà giáo bồi dưỡng GV GDTX.'] },
+
+        // --- CHƯƠNG III (Điều 47 - 65) ---
+        { id: 'd47', soDieu: 'Điều 47', chuong: 3, ten: 'Loại hình nhà trường trong hệ thống GDQD', status: 'amended',
+          tomTat: 'Công lập, Dân lập (chỉ áp dụng GDMN), Tư thục & Tư thục không vì lợi nhuận; chỉ chuyển đổi sang không vì lợi nhuận.',
+          noiDung: ['1. a) [[Công lập]]; b) [[Dân lập]] (chỉ áp dụng với [[cơ sở GDMN]]); c) [[Tư thục]] và tư thục [[không vì lợi nhuận]] (không rút vốn, không hưởng lợi tức).', '2. Chuyển đổi: [[chỉ chuyển đổi từ trường tư thục sang trường tư thục không vì lợi nhuận]]; bảo đảm quyền lợi & không thất thoát tài sản.', '3. Chính phủ quy định chi tiết.'] },
+        { id: 'd48', soDieu: 'Điều 48', chuong: 3, ten: 'Trường cơ quan nhà nước, tổ chức chính trị, CT-XH, LLVT', status: 'active',
+          tomTat: 'Đào tạo, bồi dưỡng CBCCVC, sĩ quan, kiến thức QP-AN; được cấp văn bằng chứng chỉ khi đủ điều kiện.',
+          noiDung: ['1. Đào tạo, bồi dưỡng CBCCVC, sĩ quan, QP-AN; thuộc hệ thống GDQD và được cấp văn bằng, chứng chỉ khi được phép hoạt động.', '2. Chính phủ quy định chi tiết.'] },
+        mkRep(49, 3), mkRep(50, 3), mkRep(51, 3),
+        { id: 'd52', soDieu: 'Điều 52', chuong: 3, ten: 'Thẩm quyền, thủ tục thành lập, cấp phép, giải thể, đổi tên nhà trường', status: 'amended', hl: '01/07/2026',
+          tomTat: 'Phân cấp mới: Chủ tịch UBND xã lập MN/TH/THCS; Chủ tịch UBND tỉnh lập THPT/TC/THN; Bộ trưởng GD&ĐT lập ĐH/CĐ.',
+          noiDung: ['1. Phù hợp chiến lược, quy hoạch, năng lực tài chính, CSVC, đội ngũ.', '2. Thẩm quyền thành lập / cho phép thành lập:', '  a) [[Chủ tịch UBND cấp xã]]: MN, TH, THCS, trường nhiều cấp/nội trú/bán trú cao nhất THCS.', '  b) [[Chủ tịch UBND cấp tỉnh]]: THPT, nhiều cấp/nội trú/bán trú cao nhất THPT, trung cấp, [[trung học nghề]], trường do ngoại giao/QT đề nghị.', '  c) [[Bộ trưởng Bộ GD&ĐT]]: dự bị ĐH, cao đẳng, trường đại học, đại học.', '  d) [[Bộ trưởng QP]] (MN, THPT, TC, CĐ) & [[Bộ trưởng CA]] (THPT, TC, CĐ).', '3–5. Thẩm quyền cấp phép, đình chỉ, thu hồi, sáp nhập (cấp cao hơn quyết định hoặc ngang cấp thỏa thuận); Chính phủ quy định thủ tục.'] },
+        { id: 'd53', soDieu: 'Điều 53', chuong: 3, ten: 'Điều lệ, quy chế tổ chức và hoạt động của CSGD', status: 'amended',
+          tomTat: 'Điều lệ áp dụng chung cho MN, PT gồm 7 nội dung chính; Bộ trưởng GD&ĐT ban hành.',
+          noiDung: ['1. Điều lệ áp dụng chung cho [[GDMN, GDPT]] gồm 7 nội dung (a–g): nhiệm vụ quyền hạn, tổ chức GD, nhà giáo, người học, quản lý, tài chính tài sản, quan hệ nhà trường–gia đình–xã hội.', '2. Quy chế cụ thể hóa từng loại hình; 3. [[Bộ trưởng Bộ GD&ĐT]] ban hành.'] },
+        { id: 'd54', soDieu: 'Điều 54', chuong: 3, ten: 'Nhà đầu tư', status: 'amended',
+          tomTat: 'Quyền & trách nhiệm nhà đầu tư; từ 02 nhà đầu tư trở lên bắt buộc thành lập tổ chức kinh tế.',
+          noiDung: ['1. (Đã bãi bỏ).', '2. Quyền & trách nhiệm (a–k): duyệt kế hoạch phát triển, tổng vốn góp, bầu/bãi nhiệm HĐ trường, giám sát, công khai danh sách góp vốn, vinh danh không vì lợi nhuận.', '3. Phương thức lập CSGD tư thục: a) lập tổ chức kinh tế; b) trực tiếp đầu tư. Có [[từ 02 nhà đầu tư trở lên bắt buộc thành lập tổ chức kinh tế]].'] },
+        { id: 'd55', soDieu: 'Điều 55', chuong: 3, ten: 'Hội đồng trường', status: 'amended',
+          tomTat: 'Áp dụng cho trường dân lập & tư thục (không còn HĐ trường công lập MN/PT từ 01/01/2026).',
+          noiDung: ['1. GDNN tư thục, GDĐH tư thục, trường Hiệp định theo luật chuyên ngành.', '2. [[Trường MN dân lập]]: do cộng đồng dân cư đề cử (đại diện cộng đồng, chính quyền cấp xã, người góp vốn).', '3. [[Trường MN, PT tư thục]]: đại diện nhà đầu tư bầu theo tỷ lệ vốn góp.', '4. Thủ tục, cơ cấu, quan hệ với nhà đầu tư & hiệu trưởng quy định trong điều lệ.'] },
+        { id: 'd56', soDieu: 'Điều 56', chuong: 3, ten: 'Hiệu trưởng', status: 'amended',
+          tomTat: 'Người quản lý, điều hành nhà trường; phải được bồi dưỡng nghiệp vụ quản lý và đạt chuẩn hiệu trưởng.',
+          noiDung: ['1. Chịu trách nhiệm quản lý, điều hành nhà trường, do cơ quan có thẩm quyền bổ nhiệm hoặc công nhận.', '2. Phải được đào tạo, bồi dưỡng nghiệp vụ quản lý trường học và [[đạt chuẩn hiệu trưởng]].', '3–4. (Đã bãi bỏ).'] },
+        { id: 'd57', soDieu: 'Điều 57', chuong: 3, ten: 'Hội đồng tư vấn trong nhà trường', status: 'active',
+          tomTat: 'Do hiệu trưởng thành lập để tư vấn giúp hiệu trưởng thực hiện nhiệm vụ.',
+          noiDung: ['1. Do [[hiệu trưởng]] thành lập để tư vấn giúp hiệu trưởng; 2. Quy định trong điều lệ nhà trường.'] },
+        { id: 'd58', soDieu: 'Điều 58', chuong: 3, ten: 'Tổ chức Đảng trong nhà trường', status: 'active',
+          tomTat: 'Tổ chức Đảng Cộng sản Việt Nam lãnh đạo nhà trường trong khuôn khổ Hiến pháp và pháp luật.',
+          noiDung: ['Tổ chức [[Đảng Cộng sản Việt Nam]] trong nhà trường lãnh đạo nhà trường và hoạt động trong khuôn khổ Hiến pháp, pháp luật.'] },
+        { id: 'd59', soDieu: 'Điều 59', chuong: 3, ten: 'Đoàn thể, tổ chức xã hội trong nhà trường', status: 'active',
+          tomTat: 'Góp phần thực hiện mục tiêu giáo dục và hoạt động theo quy định của pháp luật.',
+          noiDung: ['Đoàn thể, tổ chức xã hội trong nhà trường góp phần thực hiện mục tiêu giáo dục theo pháp luật.'] },
+        { id: 'd60', soDieu: 'Điều 60', chuong: 3, ten: 'Nhiệm vụ và quyền hạn của nhà trường', status: 'active',
+          tomTat: '5 nhóm nhiệm vụ quyền hạn (công khai, tuyển sinh/cấp bằng, nhân sự, nguồn lực, phối hợp); dân chủ & tự chủ.',
+          noiDung: ['1. 5 nhóm (a–đ): [[công bố công khai]] điều kiện chất lượng; tổ chức tuyển sinh/cấp văn bằng; đề xuất tuyển dụng & quản lý nhân sự; huy động nguồn lực; phối hợp gia đình–xã hội.', '2. Công lập: MN/PT thực hiện [[quy chế dân chủ]] & giải trình; GDNN/GDĐH thực hiện quyền tự chủ.', '3. Dân lập, tư thục tự chủ và tự chịu trách nhiệm.'] },
+        { id: 'd61', soDieu: 'Điều 61', chuong: 3, ten: 'Trường PTDT nội trú, bán trú, trường PT nội trú, dự bị ĐH', status: 'amended',
+          tomTat: 'Bổ sung "trường phổ thông nội trú" và đối tượng thường trú tại "xã biên giới"; ưu tiên GV, CSVC, ngân sách.',
+          noiDung: ['1. Thành lập cho người DTTS, người thường trú vùng ĐBKK, miền núi, [[xã biên giới]] (bổ sung [[trường PT nội trú]]).', '2. Ưu tiên bố trí giáo viên, CSVC, thiết bị và ngân sách.', '3. [[Bộ trưởng Bộ GD&ĐT]] ban hành quy chế và quy định điều kiện học sinh được học.'] },
+        { id: 'd62', soDieu: 'Điều 62', chuong: 3, ten: 'Trường chuyên, trường năng khiếu', status: 'amended',
+          tomTat: 'Trường chuyên ở cấp THPT; trường năng khiếu nghệ thuật, TDTT và lĩnh vực khác; ưu tiên ngân sách.',
+          noiDung: ['1. [[Trường chuyên]] lập ở cấp [[THPT]] cho HS xuất sắc; [[trường năng khiếu]] nghệ thuật, TDTT và lĩnh vực khác.', '2. Ưu tiên GV, CSVC, ngân sách (công lập) và ưu đãi (ngoài công lập); 3. Bộ trưởng GD&ĐT quy định.'] },
+        { id: 'd63', soDieu: 'Điều 63', chuong: 3, ten: 'Trường, lớp dành cho người khuyết tật', status: 'amended',
+          tomTat: 'Giúp người khuyết tật phục hồi chức năng, học văn hóa, học nghề, hòa nhập; Bộ trưởng GD&ĐT ban hành quy chế.',
+          noiDung: ['1. Phục hồi chức năng, học văn hóa, học nghề và hòa nhập cộng đồng.', '2. Ưu tiên GV, CSVC, ngân sách & chính sách ưu đãi; 3. [[Bộ trưởng Bộ GD&ĐT]] ban hành quy chế.'] },
+        { id: 'd64', soDieu: 'Điều 64', chuong: 3, ten: 'Trường giáo dưỡng', status: 'active',
+          tomTat: 'Giáo dục người chưa thành niên vi phạm pháp luật; Bộ trưởng Công an chủ trì phối hợp Bộ trưởng GD&ĐT.',
+          noiDung: ['1. Giáo dục người chưa thành niên vi phạm pháp luật tái hòa nhập xã hội.', '2. [[Bộ trưởng Bộ Công an]] chủ trì, phối hợp [[Bộ trưởng Bộ GD&ĐT]] quy định chương trình.'] },
+        { id: 'd65', soDieu: 'Điều 65', chuong: 3, ten: 'Cơ sở giáo dục khác', status: 'amended',
+          tomTat: 'Nhóm trẻ/lớp độc lập, xóa mù chữ, ngoại ngữ, tin học; các trung tâm GDTX/GDNN/hòa nhập; Viện đào tạo tiến sĩ.',
+          noiDung: ['1. a) Nhóm trẻ/lớp độc lập, xóa mù chữ, ngoại ngữ, tin học, lớp trẻ khuyết tật; b) TT GDTX, GDNN-GDTX, GDNN, học tập cộng đồng, hỗ trợ hòa nhập; c) Viện Hàn lâm, viện đào tạo tiến sĩ.', '2–3. Người đứng đầu chịu trách nhiệm; [[Chính phủ]] quy định thành lập, [[Bộ trưởng GD&ĐT]] quy định quy chế.'] },
+
+        // --- CHƯƠNG IV (Điều 66, 66a, 66b - 79) ---
+        { id: 'd66', soDieu: 'Điều 66', chuong: 4, ten: 'Nhà giáo trong CSGD thuộc hệ thống GDQD', status: 'amended',
+          tomTat: 'Phân 4 nhóm nhà giáo (cơ hữu, đồng cơ hữu, hợp đồng sau nghỉ hưu, thỉnh giảng); nhà giáo cơ hữu theo Luật Nhà giáo.',
+          noiDung: ['1. 4 nhóm: a) [[Nhà giáo cơ hữu]] (toàn thời gian tại duy nhất 1 CSGD); b) [[Nhà giáo đồng cơ hữu]] (GDNN, ĐH công lập); c) [[Nhà giáo hợp đồng toàn thời gian sau nghỉ hưu]]; d) [[Nhà giáo thỉnh giảng]].', '2. Nhà giáo cơ hữu thực hiện theo [[Luật Nhà giáo]].', '3. Bộ trưởng GD&ĐT quy định chi tiết mục c và d.'] },
+        mkRep(67, 4), mkRep(68, 4),
+        { id: 'd66a', soDieu: 'Điều 66a', chuong: 4, ten: 'Cán bộ quản lý giáo dục và cán bộ quản lý CSGD', status: 'new',
+          tomTat: 'MỚI: CBQLGD là công chức (bảo lưu phụ cấp nếu từ nhà giáo); CBQL CSGD công lập là viên chức quản lý, hưởng phụ cấp ưu đãi nghề.',
+          noiDung: ['1. [[CBQL giáo dục]]: a) Là [[công chức]]; b) Nhà giáo điều động làm CBQLGD được [[bảo lưu phụ cấp]] nhà giáo theo Chính phủ.', '2. [[CBQL cơ sở giáo dục]]: a) Công lập là [[viên chức quản lý]]; b) Theo tiêu chuẩn Bộ trưởng GD&ĐT; c) CBQL GDNN/ĐH/trường cơ quan NN đạt chuẩn được thỉnh giảng/kiêm nhiệm; d) Công lập hưởng [[phụ cấp ưu đãi nghề]]; đ) Chính phủ quy định bổ nhiệm.', '3. Không áp dụng đối với cơ sở giáo dục của lực lượng vũ trang.'] },
+        { id: 'd66b', soDieu: 'Điều 66b', chuong: 4, ten: 'Nhân sự hỗ trợ giáo dục và nhân sự khác', status: 'new',
+          tomTat: 'MỚI: Nhân sự hỗ trợ GD công lập hưởng phụ cấp ưu đãi nghề; Bộ trưởng GD&ĐT quy định khung vị trí việc làm.',
+          noiDung: ['1. [[Nhân sự hỗ trợ GD]]: a) Vị trí chuyên môn không phải nhà giáo & hỗ trợ; b) Công lập hưởng [[phụ cấp ưu đãi nghề]] theo Chính phủ; c) [[Bộ trưởng GD&ĐT]] quy định danh mục vị trí việc làm, định mức.', '2. Nhân sự khác theo Luật GDNN, GDĐH.', '3–4. Đáp ứng tiêu chuẩn; địa phương, CSGD có chính sách hỗ trợ phù hợp.'] },
+        mkRep(69, 4), mkRep(70, 4), mkRep(71, 4), mkRep(72, 4), mkRep(73, 4),
+        { id: 'd74', soDieu: 'Điều 74', chuong: 4, ten: 'CSGD đào tạo, bồi dưỡng nhà giáo, CBQL CSGD', status: 'amended',
+          tomTat: 'Trường sư phạm, khoa sư phạm/QLGD; trường sư phạm công lập được ưu tiên đầu tư và có trường thực hành.',
+          noiDung: ['1–2. Gồm trường sư phạm, CSGD có khoa sư phạm/khoa quản lý giáo dục, cơ sở được phép.', '3. [[Trường sư phạm]] công lập được ưu tiên tuyển dụng, đầu tư CSVC, ký túc xá, kinh phí và có [[trường thực hành]].', '4. Bộ trưởng GD&ĐT quy định.'] },
+        mkRep(75, 4), mkRep(76, 4), mkRep(77, 4), mkRep(78, 4),
+        { id: 'd79', soDieu: 'Điều 79', chuong: 4, ten: 'Phong tặng danh hiệu Tiến sĩ danh dự, Giáo sư danh dự', status: 'active',
+          tomTat: 'Cơ sở GDĐH phong tặng người nước ngoài/kiều bào có nhiều đóng góp (Giáo sư danh dự cần có bằng tiến sĩ).',
+          noiDung: ['1. CSGD đại học phong tặng [[Tiến sĩ danh dự]] cho người nước ngoài/kiều bào có nhiều đóng góp.', '2. Phong tặng [[Giáo sư danh dự]] yêu cầu có thêm [[bằng tiến sĩ]]; 3. Chính phủ quy định chi tiết.'] },
+
+        // --- CHƯƠNG V (Điều 80 - 88) ---
+        { id: 'd80', soDieu: 'Điều 80', chuong: 5, ten: 'Người học', status: 'amended',
+          tomTat: '6 nhóm người học: trẻ em MN, học sinh (bổ sung trường trung học nghề), sinh viên, học viên ThS, NCS, học viên GDTX.',
+          noiDung: ['1. Trẻ em GDMN; 2. Học sinh GDPT, lớp nghề, TT GDNN-GDTX, trung cấp, [[trường trung học nghề]], dự bị ĐH.', '3. Sinh viên CĐ, ĐH; 4. Học viên thạc sĩ; 5. Nghiên cứu sinh tiến sĩ; 6. Học viên GDTX.'] },
+        { id: 'd81', soDieu: 'Điều 81', chuong: 5, ten: 'Quyền của trẻ em và chính sách tại CSGD mầm non', status: 'active',
+          tomTat: 'Được chăm sóc, nuôi dưỡng, bảo vệ; miễn, giảm giá vé dịch vụ vui chơi giải trí công cộng.',
+          noiDung: ['1. a) Chăm sóc, nuôi dưỡng, giáo dục, bảo vệ theo Luật Trẻ em; b) [[Miễn, giảm giá vé]] dịch vụ vui chơi giải trí công cộng.', '2. Chính phủ quy định chính sách.'] },
+        { id: 'd82', soDieu: 'Điều 82', chuong: 5, ten: 'Nhiệm vụ của người học', status: 'active',
+          tomTat: '5 nhiệm vụ: học tập rèn luyện, tôn trọng nhà giáo, lao động/bảo vệ môi trường, giữ tài sản, phát huy truyền thống.',
+          noiDung: ['1. Học tập, rèn luyện theo quy tắc ứng xử; 2. Tôn trọng nhà giáo, nội quy, pháp luật.', '3. Tham gia lao động, hoạt động xã hội, bảo vệ môi trường; 4. Bảo vệ tài sản; 5. Phát huy truyền thống.'] },
+        { id: 'd83', soDieu: 'Điều 83', chuong: 5, ten: 'Quyền của người học', status: 'active',
+          tomTat: '10 quyền: phát triển toàn diện, vượt lớp, môi trường an toàn, cấp văn bằng, ưu tiên tuyển dụng nếu tốt nghiệp giỏi.',
+          noiDung: ['1–4. Phát triển toàn diện; tôn trọng bình đẳng; [[học vượt lớp]], rút ngắn/kéo dài thời gian; môi trường an toàn.', '5–8. Cấp văn bằng/chứng chỉ; tham gia đoàn thể; dùng CSVC, thư viện; kiến nghị xây dựng trường.', '9. [[Ưu tiên tuyển dụng]] vào cơ quan nhà nước nếu [[tốt nghiệp loại giỏi và đạo đức tốt]]; 10. Cử đại diện vào hội đồng trường.'] },
+        { id: 'd84', soDieu: 'Điều 84', chuong: 5, ten: 'Tín dụng giáo dục', status: 'active',
+          tomTat: 'Chính sách tín dụng ưu đãi lãi suất, điều kiện, thời hạn vay cho người học; xã hội hóa tín dụng GD.',
+          noiDung: ['Nhà nước có chính sách [[tín dụng ưu đãi]] về lãi suất, điều kiện, thời hạn vay; khuyến khích xã hội hóa.'] },
+        { id: 'd85', soDieu: 'Điều 85', chuong: 5, ten: 'Học bổng, trợ cấp, sư phạm & Quỹ học bổng quốc gia', status: 'amended', hl: '01/07/2026',
+          tomTat: 'Hỗ trợ SV sư phạm (02 năm bồi hoàn); BỔ SUNG Quỹ học bổng quốc gia trực thuộc Bộ GD&ĐT (K4a HL 01/07/2026).',
+          noiDung: ['1. Học bổng: a) Khuyến khích (trường chuyên, năng khiếu, GDNN, ĐH, ưu tiên tài năng/ngành trọng điểm); b) Chính sách (cử tuyển, nội trú, thương binh, khuyết tật).', '2. Trợ cấp & miễn giảm học phí (bổ sung [[xã biên giới]]). 3. Khuyến khích xã hội cấp học bổng.', '4. SV sư phạm được hỗ trợ [[học phí và sinh hoạt phí]]; sau [[02 năm]] tốt nghiệp không làm ngành GD phải bồi hoàn (hạn trả tối đa bằng thời gian đào tạo).', '4a. [[Quỹ học bổng quốc gia]] trực thuộc [[Bộ GD&ĐT]], không vì lợi nhuận; tiền tài trợ dư cuối năm [[được giữ lại quỹ]] (HL 01/07/2026). 5. Chính phủ quy định chi tiết.'] },
+        { id: 'd86', soDieu: 'Điều 86', chuong: 5, ten: 'Miễn, giảm giá vé dịch vụ công cộng cho HS, SV', status: 'active',
+          tomTat: 'Miễn, giảm giá vé giao thông, giải trí, bảo tàng, di tích lịch sử, công trình văn hóa.',
+          noiDung: ['Học sinh, sinh viên được [[miễn, giảm giá vé]] giao thông, giải trí, bảo tàng, di tích lịch sử, công trình văn hóa.'] },
+        { id: 'd87', soDieu: 'Điều 87', chuong: 5, ten: 'Chế độ cử tuyển', status: 'active',
+          tomTat: 'Dành cho HS DTTS rất ít người, vùng ĐBKK; UBND tỉnh đề xuất chỉ tiêu, xét tuyển và bố trí việc làm.',
+          noiDung: ['1. Tuyển sinh trung cấp, CĐ, ĐH theo cử tuyển cho HS DTTS rất ít người, vùng ĐBKK.', '2. [[UBND cấp tỉnh]] đề xuất chỉ tiêu, cử đi học, xét tuyển và bố trí việc làm.', '3. Người học có trách nhiệm trở về làm việc tại địa phương; 4. Chính phủ quy định chi tiết.'] },
+        { id: 'd88', soDieu: 'Điều 88', chuong: 5, ten: 'Khen thưởng đối với người học', status: 'active',
+          tomTat: 'Người học có thành tích được CSGD, cơ quan QLGD khen thưởng; đặc biệt xuất sắc thưởng theo pháp luật.',
+          noiDung: ['Người học có thành tích học tập, rèn luyện được CSGD, cơ quan QLGD khen thưởng; thành tích đặc biệt xuất sắc khen thưởng theo pháp luật.'] },
+
+        // --- CHƯƠNG VI (Điều 89 - 94) ---
+        { id: 'd89', soDieu: 'Điều 89', chuong: 6, ten: 'Trách nhiệm của nhà trường', status: 'active',
+          tomTat: 'Thực hiện phổ cập, quy tắc ứng xử, phối hợp gia đình–xã hội, bảo đảm an toàn, thông báo kết quả.',
+          noiDung: ['1. Thực hiện kế hoạch phổ cập, quy tắc ứng xử; phối hợp gia đình–xã hội; bảo đảm an toàn; thông báo kết quả cho cha mẹ.', '2. Áp dụng cho cơ sở giáo dục khác.'] },
+        { id: 'd90', soDieu: 'Điều 90', chuong: 6, ten: 'Trách nhiệm của gia đình', status: 'active',
+          tomTat: 'Nuôi dưỡng, tạo điều kiện học phổ cập/bắt buộc; tôn trọng, không xúc phạm/xâm phạm thân thể nhà giáo.',
+          noiDung: ['1. Cha mẹ, người giám hộ tạo điều kiện học tập, hoàn thành GD bắt buộc; [[tôn trọng nhà giáo]], không xúc phạm, xâm phạm thân thể nhà giáo.', '2. Xây dựng gia đình văn hóa, người lớn tuổi làm gương.'] },
+        { id: 'd91', soDieu: 'Điều 91', chuong: 6, ten: 'Trách nhiệm của cha mẹ hoặc người giám hộ', status: 'active',
+          tomTat: 'Tiếp nhận thông tin, tham gia hoạt động & ban đại diện cha mẹ, phối hợp giải quyết vấn đề.',
+          noiDung: ['1. Tiếp nhận thông tin kết quả học tập, rèn luyện; 2. Tham gia hoạt động trường & ban đại diện; 3. Phối hợp giải quyết vấn đề liên quan.'] },
+        { id: 'd92', soDieu: 'Điều 92', chuong: 6, ten: 'Ban đại diện cha mẹ học sinh, trẻ mầm non', status: 'active',
+          tomTat: 'Tổ chức từng lớp, từng trường mỗi năm học; KHÔNG tổ chức liên trường và ở các cấp hành chính.',
+          noiDung: ['1. Tổ chức mỗi năm học ở GDPT & GDMN theo từng lớp, từng trường theo quy định Bộ trưởng GD&ĐT.', '2. [[Không tổ chức]] ban đại diện cha mẹ học sinh [[liên trường và ở các cấp hành chính]].'] },
+        { id: 'd93', soDieu: 'Điều 93', chuong: 6, ten: 'Trách nhiệm của xã hội', status: 'active',
+          tomTat: 'Cơ quan, tổ chức, cá nhân, MTTQ VN, Đoàn TNCS HCM, Đội TNTP HCM phối hợp xây dựng môi trường GD an toàn.',
+          noiDung: ['1. a–d: Hỗ trợ hoạt động GD/NCKH, ngăn chặn ảnh hưởng xấu, tạo điều kiện phổ cập, hỗ trợ nguồn lực.', '2. MTTQ VN động viên toàn dân; 3. Đoàn TNCS HCM & Đội TNTP HCM phối hợp vận động.'] },
+        { id: 'd94', soDieu: 'Điều 94', chuong: 6, ten: 'Quỹ khuyến học, quỹ bảo trợ giáo dục', status: 'active',
+          tomTat: 'Nhà nước khuyến khích tổ chức, cá nhân thành lập quỹ khuyến học, quỹ bảo trợ giáo dục.',
+          noiDung: ['Nhà nước khuyến khích tổ chức, cá nhân thành lập [[quỹ khuyến học, quỹ bảo trợ giáo dục]] theo quy định pháp luật.'] },
+
+        // --- CHƯƠNG VII (Điều 95 - 103) ---
+        { id: 'd95', soDieu: 'Điều 95', chuong: 7, ten: 'Nguồn tài chính đầu tư cho giáo dục', status: 'active',
+          tomTat: '6 nguồn: NSNN, vốn đầu tư, thu dịch vụ/SXKD, đặt hàng Nhà nước, vốn vay, tài trợ/viện trợ.',
+          noiDung: ['1. Ngân sách nhà nước; 2. Vốn đầu tư tổ chức, cá nhân trong/ngoài nước; 3. Thu dịch vụ GD, KHCN, SXKD, lãi tiền gửi.', '4. Kinh phí đặt hàng, giao nhiệm vụ; 5. Vốn vay; 6. Tài trợ, viện trợ, tặng cho.'] },
+        { id: 'd96', soDieu: 'Điều 96', chuong: 7, ten: 'Ngân sách nhà nước đầu tư cho giáo dục', status: 'amended',
+          tomTat: 'Tối thiểu 20% tổng chi NSNN, trong đó chi đầu tư ít nhất 5% và chi cho GD đại học ít nhất 3%.',
+          noiDung: ['1. Chi cho GD&ĐT [[tối thiểu 20%]] tổng chi NSNN, trong đó [[chi đầu tư đạt ít nhất 5%]] và [[chi cho GD đại học đạt ít nhất 3%]] tổng chi NSNN.', '2. Phân bổ công khai, dân chủ, bảo đảm phổ cập & vùng ĐBKK; 3. Quản lý sử dụng hiệu quả.'] },
+        { id: 'd97', soDieu: 'Điều 97', chuong: 7, ten: 'Ưu tiên đầu tư tài chính và đất đai xây dựng trường học', status: 'active',
+          tomTat: 'Đưa xây dựng trường học, ký túc xá vào quy hoạch KT-XH; ưu tiên tài chính và đất đai.',
+          noiDung: ['Bộ, HĐND, UBND các cấp ưu tiên đầu tư [[tài chính và đất đai]] xây dựng trường học, công trình TDTT, văn hóa và [[ký túc xá]] trong quy hoạch KT-XH.'] },
+        { id: 'd98', soDieu: 'Điều 98', chuong: 7, ten: 'Khuyến khích đầu tư cho giáo dục', status: 'active',
+          tomTat: 'Khoản đóng góp, tài trợ cho giáo dục được trừ khi xác định thu nhập chịu thuế.',
+          noiDung: ['1. Khuyến khích đóng góp trí tuệ, công sức, tài sản; 2. Khoản đóng góp, tài trợ [[được trừ khi xác định thu nhập chịu thuế]]; 3. Ghi nhận đóng góp.'] },
+        { id: 'd99', soDieu: 'Điều 99', chuong: 7, ten: 'Học phí, dịch vụ phục vụ và hỗ trợ hoạt động giáo dục', status: 'amended',
+          tomTat: 'MIỄN học phí MN, PT công lập; HỖ TRỢ học phí cho dân lập, tư thục (HĐND tỉnh quyết định mức).',
+          noiDung: ['1. Học phí chi trả chi phí dịch vụ GD; 2. Chi phí dịch vụ, mức thu tuyển sinh & dịch vụ hỗ trợ theo nguyên tắc [[tính đúng, tính đủ]].', '3. Trẻ em MN, HS phổ thông, người học CT GDPT ở trường công lập được [[miễn học phí]]; ở trường dân lập, tư thục được Nhà nước [[hỗ trợ tiền đóng học phí]] do [[HĐND cấp tỉnh]] quyết định.', '4. Cơ chế thu, quản lý (a–đ): Chính phủ, HĐND tỉnh, UBND tỉnh, GDNN/ĐH, dân lập/tư thục công khai mức thu.'] },
+        { id: 'd100', soDieu: 'Điều 100', chuong: 7, ten: 'Ưu đãi về thuế đối với SGK, tài liệu, thiết bị dạy học', status: 'active',
+          tomTat: 'Xuất bản SGK, sản xuất/nhập khẩu thiết bị dạy học, đồ chơi mầm non được ưu đãi thuế.',
+          noiDung: ['Xuất bản SGK, giáo trình; sản xuất cung ứng thiết bị dạy học, đồ chơi MN; nhập khẩu thiết bị nghiên cứu được [[ưu đãi về thuế]].'] },
+        { id: 'd101', soDieu: 'Điều 101', chuong: 7, ten: 'Chế độ tài chính đối với cơ sở giáo dục', status: 'active',
+          tomTat: 'Công lập theo Luật NSNN/tài sản công; dân lập, tư thục tự chủ tài chính; bắt buộc công khai chi phí, học phí.',
+          noiDung: ['1. Công lập theo Luật NSNN, Luật Quản lý tài sản công.', '2. Dân lập, tư thục tự chủ tài chính, chia lợi nhuận theo vốn góp (trừ không vì lợi nhuận).', '3. Công khai chi phí & mức thu theo từng năm học (MN, PT) và dự kiến cả khóa (GDNN, ĐH).'] },
+        { id: 'd102', soDieu: 'Điều 102', chuong: 7, ten: 'Quyền sở hữu tài sản, chuyển nhượng vốn dân lập, tư thục', status: 'amended',
+          tomTat: 'Tài sản dân lập thuộc pháp nhân trường; tư thục thuộc nhà đầu tư; chuyển nhượng vốn không gián đoạn dạy học.',
+          noiDung: ['1. Tài sản trường dân lập thuộc sở hữu của [[pháp nhân nhà trường]].', '2. Tài sản trường tư thục thuộc sở hữu của [[nhà đầu tư]] theo biên bản góp vốn.', '3. Chuyển nhượng vốn không làm gián đoạn hoạt động GD, bảo đảm quyền lợi & [[thông báo tới cơ quan QLGD]].'] },
+        { id: 'd103', soDieu: 'Điều 103', chuong: 7, ten: 'Chính sách ưu đãi đối với trường dân lập, tư thục', status: 'amended',
+          tomTat: 'Được giao/thuê đất, CSVC, ưu đãi thuế, tín dụng, bảo đảm kinh phí chính sách người học Điều 85.',
+          noiDung: ['1. Được giao/cho thuê đất, CSVC, hỗ trợ ngân sách khi đặt hàng, ưu đãi thuế & tín dụng, kinh phí chính sách người học Điều 85.', '2. (Đã bãi bỏ).'] },
+
+        // --- CHƯƠNG VIII (Điều 104 - 112) ---
+        { id: 'd104', soDieu: 'Điều 104', chuong: 8, ten: 'Nội dung quản lý nhà nước về giáo dục', status: 'amended',
+          tomTat: '12 nội dung QLNN (sửa K3 bổ sung chuẩn nghề nghiệp, vị trí việc làm, quy tắc ứng xử, thẩm quyền tuyển dụng nhà giáo).',
+          noiDung: ['1–2. Chiến lược, quy hoạch; pháp luật, điều lệ, đánh giá khen thưởng kỷ luật người học.', '3. [[Chuẩn nghề nghiệp nhà giáo]], chế độ làm việc, khung vị trí việc làm, [[quy tắc ứng xử]], chức danh tương đương, thẩm quyền tuyển dụng nhà giáo, bồi dưỡng.', '4–12. Chương trình, SGK, thi, văn bằng; kiểm định CLGD; thống kê; bộ máy; đào tạo CBQL; nguồn lực; KHCN; hợp tác QT; thanh tra, kiểm tra.'] },
+        { id: 'd105', soDieu: 'Điều 105', chuong: 8, ten: 'Cơ quan quản lý nhà nước về giáo dục', status: 'amended',
+          tomTat: 'Chính phủ thống nhất quản lý; Bộ GD&ĐT quản lý cả MN, PT, ĐH, GDNN và GDTX (bỏ Bộ LĐTBXH).',
+          noiDung: ['1. [[Chính phủ]] thống nhất quản lý; trình Quốc hội/UBTVQH chủ trương lớn & thí điểm đại trà.', '2. [[Bộ GD&ĐT]] quản lý MN, PT, ĐH, [[GDNN]] và GDTX (đã bỏ Bộ LĐTBXH).', '3. (Đã bãi bỏ); 4. Các Bộ phối hợp; 5. [[UBND các cấp]] quản lý theo phân cấp, ủy quyền.'] },
+        { id: 'd106', soDieu: 'Điều 106', chuong: 8, ten: 'Nguyên tắc hợp tác quốc tế về giáo dục', status: 'active',
+          tomTat: 'Tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi.',
+          noiDung: ['Mở rộng hợp tác quốc tế theo nguyên tắc [[tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi]].'] },
+        { id: 'd107', soDieu: 'Điều 107', chuong: 8, ten: 'Hợp tác về giáo dục với nước ngoài', status: 'amended',
+          tomTat: 'Bổ sung K2a khuyến khích CSGD VN mở văn phòng đại diện, đào tạo ở nước ngoài, thúc đẩy ngoại giao tri thức.',
+          noiDung: ['1–2. Khuyến khích hợp tác, công dân VN ra nước ngoài học tập, giảng dạy, nghiên cứu.', '2a. Khuyến khích CSGD VN [[thành lập văn phòng đại diện]], mở rộng đào tạo, đầu tư ở nước ngoài, thúc đẩy [[ngoại giao tri thức]].', '3–4. Ngân sách cử đi học ngành then chốt; Chính phủ quy định chi tiết.'] },
+        { id: 'd108', soDieu: 'Điều 108', chuong: 8, ten: 'Hợp tác, đầu tư của nước ngoài về giáo dục', status: 'amended',
+          tomTat: 'Bổ sung quyền "làm quản lý"; 5 hình thức hợp tác đầu tư nước ngoài tại Việt Nam.',
+          noiDung: ['1. Khuyến khích tổ chức, cá nhân nước ngoài, kiều bào giảng dạy, học tập, [[làm quản lý]], đầu tư, nghiên cứu tại VN.', '2. Tôn trọng bản sắc văn hóa dân tộc, đúng pháp luật VN.', '3. 5 hình thức (a–đ): [[liên kết GD]], [[văn phòng đại diện]], [[phân hiệu]], [[thành lập CSGD]], hình thức khác. 4. Chính phủ quy định.'] },
+        { id: 'd109', soDieu: 'Điều 109', chuong: 8, ten: 'Công nhận văn bằng nước ngoài', status: 'amended',
+          tomTat: 'Công nhận khi cơ sở nước ngoài hoạt động hợp pháp, bảo đảm chất lượng; Bộ trưởng GD&ĐT quy định chi tiết.',
+          noiDung: ['1. Được công nhận khi CSGD nước ngoài hoạt động hợp pháp, chương trình bảo đảm chất lượng và phù hợp pháp luật VN.', '2. [[Bộ trưởng Bộ GD&ĐT]] quy định điều kiện, trình tự, thủ tục, thẩm quyền công nhận.'] },
+        { id: 'd110', soDieu: 'Điều 110', chuong: 8, ten: 'Bảo đảm chất lượng và kiểm định chất lượng giáo dục', status: 'amended',
+          tomTat: 'MN, PT, GDTX tập trung bảo đảm chất lượng & công nhận đạt chuẩn quốc gia; GDNN/GDĐH theo luật chuyên ngành.',
+          noiDung: ['1. Bảo đảm chất lượng là nhiệm vụ [[thường xuyên, liên tục]] của CSGD.', '2. MN, PT, GDTX tập trung đổi mới dạy học, đội ngũ, quản trị và [[công nhận trường đạt chuẩn quốc gia]].', '3. GDNN, GDĐH thực hiện theo Luật GDNN, Luật GDĐH; 4. Bộ trưởng GD&ĐT quy định.'] },
+        mkRep(111, 8),
+        { id: 'd112', soDieu: 'Điều 112', chuong: 8, ten: 'Tổ chức kiểm định chất lượng giáo dục', status: 'amended',
+          tomTat: '3 loại tổ chức kiểm định; Chính phủ quy định thủ tục, Bộ trưởng GD&ĐT cấp phép, đình chỉ, giải thể, công nhận.',
+          noiDung: ['1. 3 loại: a) Nhà nước lập; b) Tổ chức, cá nhân trong/ngoài nước lập; c) Tổ chức kiểm định nước ngoài.', '2. a) [[Chính phủ]] quy định điều kiện, thủ tục; b) [[Bộ trưởng GD&ĐT]] quyết định thành lập, cấp phép, đình chỉ, giải thể, công nhận tổ chức nước ngoài; c) GDNN/ĐH theo luật riêng.'] },
+
+        // --- CHƯƠNG IX (Điều 113 - 115 & Điều 2 Luật 123/2025) ---
+        mkRep(113, 9),
+        { id: 'd114', soDieu: 'Điều 114', chuong: 9, ten: 'Hiệu lực thi hành (Luật 43/2019/QH14)', status: 'active',
+          tomTat: 'Luật Giáo dục 43/2019/QH14 có hiệu lực từ 01/07/2020, thay thế Luật Giáo dục 2005.',
+          noiDung: ['1. Luật Giáo dục số 43/2019/QH14 có hiệu lực từ [[ngày 01 tháng 7 năm 2020]].', '2. Luật Giáo dục năm 2005 (sửa đổi 2009, 2014, 2015) hết hiệu lực.'] },
+        mkRep(115, 9),
+        { id: 'd123', soDieu: 'Điều 2 (L123)', chuong: 9, ten: 'Hiệu lực & Chuyển tiếp Luật sửa đổi 123/2025/QH15', status: 'new', hl: '01/07/2026',
+          tomTat: 'Hiệu lực chung 01/01/2026; 6 nội dung từ 01/07/2026; kết thúc HĐ trường công lập MN/PT, bằng THCS cũ vẫn có giá trị.',
+          noiDung: ['1. Hiệu lực chung từ [[ngày 01/01/2026]].', '2. Hiệu lực từ [[ngày 01/07/2026]]: K3 Đ6, Đ14, K4 Đ44, Đ52, K4a Đ85 và quy định Chính phủ miễn phí SGK tại Đ32.', '3. Chuyển tiếp (a–e):', '  a) Giấy CN kiểm định MN/PT/GDTX còn hạn tiếp tục dùng đến hết hạn.', '  b) [[Hội đồng trường công lập MN, PT kết thúc từ 01/01/2026]], bàn giao hiệu trưởng & báo cáo trong [[06 tháng]].', '  c) Hồ sơ nộp trước 01/07/2026 giải quyết theo luật cũ; d) Tài liệu GDĐP trình trước 01/07/2026 Bộ trưởng cho ý kiến, Chủ tịch tỉnh duyệt.', '  đ) [[Bằng tốt nghiệp THCS]] cấp trước 01/01/2026 [[tiếp tục có giá trị pháp lý]].', '  e) Trường tư thục có từ 2 nhà đầu tư lập trực tiếp phải lập tổ chức kinh tế trong tối đa [[12 tháng]] từ 01/01/2026.'] }
+      ];
+
+      const ACTIVE_ARTICLES = ARTICLES.filter(function (a) { return a.status !== 'repealed'; });
+
+      // =========================================================================
+      // 2. KHO 35 CÂU HỎI TRẮC NGHIỆM TRỌNG TÂM 2026
+      // =========================================================================
+      const STATIC_QUIZ = [
+        { q: 'Luật số 123/2025/QH15 sửa đổi, bổ sung Luật Giáo dục có hiệu lực chung từ ngày nào?', opts: ['01/07/2025', '01/01/2026', '25/03/2026', '01/07/2026'], ans: 1, exp: 'Khoản 1 Điều 2 Luật 123/2025/QH15: Hiệu lực chung từ 01/01/2026 (một số điều khoản từ 01/07/2026).' },
+        { q: 'Theo Điều 14 mới (HL 01/07/2026), cấp học nào là giáo dục bắt buộc?', opts: ['Chỉ giáo dục tiểu học', 'Giáo dục tiểu học và giáo dục THCS', 'Mầm non và tiểu học', 'Tiểu học, THCS và THPT'], ans: 1, exp: 'Khoản 1 Điều 14 mới: Giáo dục tiểu học và giáo dục trung học cơ sở là giáo dục bắt buộc.' },
+        { q: 'Theo Điều 14 mới (HL 01/07/2026), Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ ở độ tuổi nào?', opts: ['Từ 05 tuổi', 'Từ 03 tuổi đến 06 tuổi', 'Từ 03 tháng đến 06 tuổi', 'Từ 04 tuổi đến 05 tuổi'], ans: 1, exp: 'Khoản 1 Điều 14 mới: Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em từ 03 tuổi đến 06 tuổi.' },
+        { q: 'Theo Điều 6 và Điều 35 mới, cấp học nào trong GDNN được xác định cùng cấp học với giáo dục THPT?', opts: ['Trình độ sơ cấp', 'Giáo dục trung học nghề', 'Trình độ trung cấp', 'Trình độ cao đẳng'], ans: 1, exp: 'Khoản 2 Điều 35 mới: Giáo dục trung học nghề dành cho người hoàn thành THCS và cùng cấp học với giáo dục THPT.' },
+        { q: 'Theo Điều 12 và Điều 34 mới, học sinh học hết chương trình THCS đủ điều kiện sẽ được cấp gì?', opts: ['Bằng tốt nghiệp THCS do Trưởng phòng GD cấp', 'Hiệu trưởng nhà trường xác nhận học bạ hoàn thành chương trình THCS', 'Giấy chứng nhận do Sở GD&ĐT cấp', 'Chứng chỉ học vấn cơ sở'], ans: 1, exp: 'Khoản 1 Điều 34 mới: Bỏ bằng tốt nghiệp THCS; hiệu trưởng nhà trường xác nhận học bạ việc hoàn thành chương trình THCS.' },
+        { q: 'Bằng tốt nghiệp THCS đã được cấp trước ngày 01/01/2026 có còn giá trị pháp lý không?', opts: ['Hết giá trị từ 01/01/2026', 'Tiếp tục có giá trị pháp lý trong học tập, tuyển dụng và giao dịch dân sự', 'Chỉ có giá trị trong 12 tháng', 'Phải đổi sang giấy xác nhận học bạ'], ans: 1, exp: 'Điểm đ khoản 3 Điều 2 Luật 123/2025/QH15: Bằng tốt nghiệp THCS cấp trước 01/01/2026 tiếp tục có giá trị pháp lý.' },
+        { q: 'Ai có thẩm quyền quyết định một bộ sách giáo khoa GDPT sử dụng thống nhất toàn quốc (Điều 32 mới)?', opts: ['Chính phủ', 'Quốc hội', 'Bộ trưởng Bộ Giáo dục và Đào tạo', 'Chủ tịch UBND cấp tỉnh'], ans: 2, exp: 'Điểm b khoản 1 Điều 32 mới: Bộ trưởng Bộ GD&ĐT quyết định một bộ SGK GDPT sử dụng thống nhất toàn quốc.' },
+        { q: 'Cơ quan nào quy định việc miễn phí sách giáo khoa cho học sinh và khi nào có hiệu lực (Điều 32 mới)?', opts: ['Bộ GD&ĐT – từ 01/01/2026', 'Chính phủ – từ 01/07/2026', 'UBND tỉnh – từ 01/01/2026', 'Quốc hội – từ 01/09/2026'], ans: 1, exp: 'Điểm b khoản 1 Điều 32 & khoản 2 Điều 2 Luật 123/2025: Chính phủ quy định việc miễn phí SGK, hiệu lực từ 01/07/2026.' },
+        { q: 'Ai có thẩm quyền phê duyệt Tài liệu giáo dục địa phương theo Điều 32 mới?', opts: ['Bộ trưởng Bộ GD&ĐT', 'Chủ tịch UBND cấp tỉnh', 'Giám đốc Sở GD&ĐT', 'Chủ tịch HĐND cấp tỉnh'], ans: 1, exp: 'Điểm c khoản 2 Điều 32 mới: Chủ tịch UBND cấp tỉnh lập Hội đồng thẩm định và phê duyệt tài liệu giáo dục địa phương.' },
+        { q: 'Theo Điều 52 mới (HL 01/07/2026), ai có thẩm quyền quyết định thành lập trường mầm non, tiểu học, THCS?', opts: ['Chủ tịch UBND cấp huyện', 'Chủ tịch UBND cấp xã', 'Giám đốc Sở GD&ĐT', 'Chủ tịch UBND cấp tỉnh'], ans: 1, exp: 'Điểm a khoản 2 Điều 52 mới: Chủ tịch UBND cấp xã quyết định đối với trường MN, TH, THCS và trường nhiều cấp/nội trú/bán trú cao nhất là THCS.' },
+        { q: 'Theo Điều 52 mới, ai có thẩm quyền thành lập trường THPT, trường trung cấp, trường trung học nghề trên địa bàn tỉnh?', opts: ['Chủ tịch UBND cấp xã', 'Chủ tịch UBND cấp tỉnh', 'Bộ trưởng Bộ GD&ĐT', 'Thủ tướng Chính phủ'], ans: 1, exp: 'Điểm b khoản 2 Điều 52 mới: Chủ tịch UBND cấp tỉnh quyết định đối với trường THPT, trung cấp, trung học nghề trên địa bàn tỉnh.' },
+        { q: 'Theo Điều 52 mới, ai quyết định thành lập trường dự bị đại học, cao đẳng, trường đại học, đại học?', opts: ['Thủ tướng Chính phủ', 'Bộ trưởng Bộ GD&ĐT', 'Chủ tịch UBND cấp tỉnh', 'Bộ Nội vụ'], ans: 1, exp: 'Điểm c khoản 2 Điều 52 mới: Bộ trưởng Bộ GD&ĐT quyết định đối với trường dự bị đại học, cao đẳng, trường đại học, đại học.' },
+        { q: 'Theo Điều 96 mới, ngân sách nhà nước chi cho giáo dục, đào tạo phải bảo đảm tỷ lệ nào?', opts: ['Tối thiểu 15% tổng chi NSNN', 'Tối thiểu 20% tổng chi NSNN (chi đầu tư ≥5%, GDĐH ≥3%)', 'Tối thiểu 25% tổng chi NSNN (chi đầu tư ≥10%)', 'Tối thiểu 20% GDP'], ans: 1, exp: 'Khoản 1 Điều 96 mới: Tối thiểu 20% tổng chi NSNN, trong đó chi đầu tư đạt ít nhất 5% và chi cho GDĐH đạt ít nhất 3%.' },
+        { q: 'Theo Điều 99 mới, chính sách học phí đối với trẻ em mầm non, học sinh phổ thông công lập là gì?', opts: ['Giảm 50% học phí', 'Được miễn học phí', 'Chỉ miễn cấp tiểu học', 'Thu theo khung Chính phủ'], ans: 1, exp: 'Khoản 3 Điều 99 mới: Trẻ em MN, HS phổ thông, người học CT GDPT trong CSGD công lập được miễn học phí.' },
+        { q: 'Theo Điều 99 mới, trẻ em MN, HS phổ thông trong trường dân lập, tư thục được hưởng chính sách học phí gì?', opts: ['Không được hỗ trợ', 'Được Nhà nước hỗ trợ tiền đóng học phí (do HĐND cấp tỉnh quyết định mức)', 'Được miễn 100% học phí theo mức trường tư thu', 'Chỉ hỗ trợ hộ nghèo'], ans: 1, exp: 'Khoản 3 Điều 99 mới: Được Nhà nước hỗ trợ tiền đóng học phí, mức hỗ trợ do HĐND cấp tỉnh quyết định, không vượt mức thu của trường.' },
+        { q: 'Hội đồng trường của cơ sở GDMN và GDPT công lập được quy định thế nào từ 01/01/2026?', opts: ['Tiếp tục hoạt động bình thường', 'Kết thúc hoạt động từ 01/01/2026, bàn giao hiệu trưởng & báo cáo trong 06 tháng', 'Chuyển thành Hội đồng tư vấn', 'Sáp nhập với Ban đại diện cha mẹ'], ans: 1, exp: 'Điểm b khoản 3 Điều 2 Luật 123/2025: Hội đồng trường MN, PT công lập kết thúc hoạt động từ 01/01/2026, báo cáo cơ quan quản lý trong 06 tháng.' },
+        { q: 'Theo Điều 54 mới, trường hợp có từ bao nhiêu nhà đầu tư trở lên lập CSGD tư thục thì bắt buộc thành lập tổ chức kinh tế?', opts: ['Từ 02 nhà đầu tư trở lên', 'Từ 03 nhà đầu tư trở lên', 'Từ 05 nhà đầu tư trở lên', 'Không bắt buộc'], ans: 0, exp: 'Khoản 3 Điều 54 mới: Trường hợp có từ hai nhà đầu tư trở lên thì bắt buộc thành lập tổ chức kinh tế.' },
+        { q: 'Theo Điều 66 mới, nhà giáo cơ hữu thực hiện chế độ làm việc như thế nào?', opts: ['Làm bán thời gian nhiều trường', 'Toàn thời gian tại duy nhất một cơ sở giáo dục, thực hiện theo Luật Nhà giáo', 'Chỉ áp dụng cho trường tư', 'Theo hợp đồng thỉnh giảng'], ans: 1, exp: 'Khoản 1 và 2 Điều 66 mới: Nhà giáo cơ hữu làm việc toàn thời gian tại duy nhất 1 CSGD và thực hiện theo Luật Nhà giáo.' },
+        { q: 'Theo Điều 66a mới, cán bộ quản lý giáo dục là công chức hay viên chức?', opts: ['Viên chức quản lý', 'Công chức (nhà giáo điều động làm CBQLGD được bảo lưu phụ cấp)', 'Hợp đồng lao động', 'Cán bộ bán chuyên trách'], ans: 1, exp: 'Khoản 1 Điều 66a: Cán bộ quản lý giáo dục là công chức; còn cán bộ quản lý CSGD công lập là viên chức quản lý.' },
+        { q: 'Theo Điều 66b mới, nhân sự hỗ trợ giáo dục trong cơ sở giáo dục công lập được hưởng chế độ gì?', opts: ['Không hưởng phụ cấp nghề', 'Được hưởng phụ cấp ưu đãi nghề và các chế độ khác theo Chính phủ', 'Chỉ hưởng lương cơ sở', 'Hưởng 50% phụ cấp nhà giáo'], ans: 1, exp: 'Điểm b khoản 1 Điều 66b: Nhân sự hỗ trợ giáo dục trong CSGD công lập được hưởng phụ cấp ưu đãi nghề theo quy định Chính phủ.' },
+        { q: 'Quỹ học bổng quốc gia (khoản 4a Điều 85 mới, HL 01/07/2026) trực thuộc cơ quan nào?', opts: ['Bộ Tài chính', 'Bộ Giáo dục và Đào tạo', 'Chính phủ', 'Trung ương Đoàn'], ans: 1, exp: 'Khoản 4a Điều 85 mới: Quỹ học bổng quốc gia trực thuộc Bộ GD&ĐT, hoạt động không vì lợi nhuận.' },
+        { q: 'Cuối năm ngân sách, khoản đóng góp tự nguyện, hiến tặng cho Quỹ học bổng quốc gia chưa dùng hết xử lý thế nào?', opts: ['Nộp lại ngân sách nhà nước', 'Được giữ lại quỹ để sử dụng, không phải nộp lại ngân sách', 'Chuyển sang quỹ khen thưởng', 'Chia đều cho các trường'], ans: 1, exp: 'Điểm a khoản 4a Điều 85: Khoản đóng góp tự nguyện, hiến, tặng không dùng hết được giữ lại quỹ, không phải nộp lại NSNN.' },
+        { q: 'Sinh viên sư phạm được hỗ trợ học phí và sinh hoạt phí, sau bao lâu kể từ khi tốt nghiệp không làm ngành GD phải bồi hoàn?', opts: ['01 năm', '02 năm', '03 năm', '05 năm'], ans: 1, exp: 'Khoản 4 Điều 85: Sau 02 năm kể từ khi tốt nghiệp không công tác trong ngành GD phải bồi hoàn; hạn trả tối đa bằng thời gian đào tạo.' },
+        { q: 'Theo Điều 105 mới, cơ quan nào chịu trách nhiệm trước Chính phủ quản lý nhà nước về giáo dục nghề nghiệp?', opts: ['Bộ Lao động - Thương binh và Xã hội', 'Bộ Giáo dục và Đào tạo', 'Bộ Nội vụ', 'Bộ Kế hoạch và Đầu tư'], ans: 1, exp: 'Khoản 2 Điều 105 mới: Bộ GD&ĐT quản lý nhà nước về MN, PT, ĐH, GDNN và GDTX (đã bỏ Bộ LĐTBXH).' },
+        { q: 'Loại hình trường dân lập trong hệ thống giáo dục quốc dân chỉ áp dụng đối với cấp học nào (Điều 47)?', opts: ['Mọi cấp học', 'Chỉ cơ sở giáo dục mầm non', 'Mầm non và tiểu học', 'Giáo dục nghề nghiệp'], ans: 1, exp: 'Điểm b khoản 1 Điều 47: Loại hình trường dân lập chỉ áp dụng đối với cơ sở giáo dục mầm non.' },
+        { q: 'Việc chuyển đổi loại hình nhà trường theo Điều 47 chỉ được thực hiện theo chiều nào?', opts: ['Công lập sang tư thục', 'Tư thục sang tư thục hoạt động không vì lợi nhuận', 'Dân lập sang công lập', 'Không vì lợi nhuận sang vì lợi nhuận'], ans: 1, exp: 'Điểm a khoản 2 Điều 47: Chỉ chuyển đổi loại hình nhà trường từ trường tư thục sang trường tư thục hoạt động không vì lợi nhuận.' },
+        { q: 'Hội đồng quốc gia thẩm định chương trình GDMN và GDPT phải có tỷ lệ nhà giáo đang giảng dạy ít nhất bao nhiêu?', opts: ['Ít nhất 1/4', 'Ít nhất 1/3', 'Ít nhất 1/2', 'Ít nhất 2/3'], ans: 1, exp: 'Khoản 2 Điều 25 và khoản 2 Điều 31: Hội đồng phải có ít nhất một phần ba (1/3) tổng số thành viên là nhà giáo đang giảng dạy cấp học tương ứng.' },
+        { q: 'Theo Điều 28, giáo dục phổ thông được chia thành hai giai đoạn nào?', opts: ['Cơ sở và nâng cao', 'Giáo dục cơ bản (TH+THCS) và giáo dục định hướng nghề nghiệp (THPT)', 'Bắt buộc và tự chọn', 'Phổ cập và chuyên sâu'], ans: 1, exp: 'Khoản 3 Điều 28: Giai đoạn GD cơ bản (Tiểu học + THCS) và giai đoạn GD định hướng nghề nghiệp (THPT).' },
+        { q: 'Theo Điều 92, Ban đại diện cha mẹ học sinh KHÔNG được tổ chức ở cấp nào?', opts: ['Từng lớp', 'Từng trường', 'Liên trường và ở các cấp hành chính', 'Trường mầm non'], ans: 2, exp: 'Khoản 2 Điều 92: Không tổ chức ban đại diện cha mẹ học sinh, trẻ mầm non liên trường và ở các cấp hành chính.' },
+        { q: 'Theo Điều 61 mới, loại hình trường chuyên biệt nào được bổ sung cùng trường PTDT nội trú, bán trú và dự bị đại học?', opts: ['Trường năng khiếu thể thao', 'Trường phổ thông nội trú', 'Trường thực hành sư phạm', 'Trường giáo dưỡng'], ans: 1, exp: 'Điều 61 mới bổ sung "trường phổ thông nội trú" và đối tượng thường trú tại "xã biên giới".' },
+        { q: 'Theo Điều 19 mới, Nhà nước có chính sách thúc đẩy ứng dụng công nghệ nào có kiểm soát trong CSGD?', opts: ['Tiền mã hóa', 'Trí tuệ nhân tạo (AI)', 'Năng lượng hạt nhân', 'Công nghệ sinh học'], ans: 1, exp: 'Khoản 3 và 5 Điều 19 mới: Ứng dụng công nghệ, trí tuệ nhân tạo (AI) có kiểm soát và ưu tiên đầu tư hạ tầng AI trong GD&ĐT.' },
+        { q: 'Theo Điều 110 mới, hoạt động bảo đảm chất lượng đối với MN, PT, GDTX tập trung vào nội dung nào?', opts: ['Kiểm định bắt buộc bởi tổ chức nước ngoài', 'Đổi mới dạy học, phát triển đội ngũ, quản trị và công nhận trường đạt chuẩn quốc gia', 'Chỉ xếp hạng đại học', 'Xóa bỏ đánh giá chất lượng'], ans: 1, exp: 'Khoản 2 Điều 110 mới: Tập trung đổi mới phương pháp, phát triển đội ngũ, quản trị và công nhận trường đạt chuẩn quốc gia.' },
+        { q: 'Theo Điều 79, người nước ngoài được phong tặng danh hiệu Giáo sư danh dự phải đáp ứng điều kiện học vị nào?', opts: ['Bằng cử nhân', 'Bằng thạc sĩ', 'Bằng tiến sĩ', 'Không yêu cầu bằng cấp'], ans: 2, exp: 'Khoản 2 Điều 79: Giáo sư danh dự yêu cầu phải có bằng tiến sĩ.' },
+        { q: 'Theo Điều 102, tài sản của trường dân lập thuộc quyền sở hữu của ai?', opts: ['UBND cấp xã', 'Pháp nhân nhà trường', 'Nhà đầu tư góp vốn', 'Hiệu trưởng'], ans: 1, exp: 'Khoản 1 Điều 102: Tài sản của trường dân lập thuộc sở hữu của pháp nhân nhà trường (còn trường tư thục thuộc nhà đầu tư).' },
+        { q: 'Luật số 123/2025/QH15 đã bãi bỏ tổng cộng bao nhiêu Điều của Luật Giáo dục 2019?', opts: ['12 Điều', '15 Điều', '18 Điều', '20 Điều'], ans: 2, exp: 'Tổng cộng 18 Điều bị bãi bỏ: Đ18; Đ49–51; Đ67–73; Đ75–78; Đ111; Đ113; Đ115.' }
+      ];
+
+      // =========================================================================
+      // 3. TRẠNG THÁI & LƯU TRỮ (KHÓA RIÊNG: luat_giao_duc_2026_v2)
+      // =========================================================================
+      const STORAGE_KEY = 'luat_giao_duc_2026_v2';
+      const state = {
+        tab: 'study',
+        mastered: {},
+        theme: 'light',
+        cloze: false,
+        hideRepealed: true,
+        studyChapter: 'all',
+        studyFilter: 'all',
+        studySearch: '',
+        openArticles: { d1: true },
+        matchBestSec: null,
+        audio: {
+          mode: 'continuous', source: 'all', rate: 1, voiceURI: '', loopOne: false,
+          playlist: ACTIVE_ARTICLES.slice(), index: 0, isPlaying: false, singleId: null
+        },
+        fc: {
+          filter: 'all', mode: 'num2title', autoRead: false,
+          deck: ACTIVE_ARTICLES.slice(), index: 0, flipped: false
+        }
+      };
+
+      function safeLoad() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const d = JSON.parse(raw);
+          if (d.mastered && typeof d.mastered === 'object') state.mastered = d.mastered;
+          if (d.theme === 'dark' || d.theme === 'light') state.theme = d.theme;
+          if (d.audioRate) state.audio.rate = Number(d.audioRate) || 1;
+          if (d.audioMode) state.audio.mode = d.audioMode;
+          if (d.audioVoice) state.audio.voiceURI = d.audioVoice;
+          if (typeof d.fcAutoRead === 'boolean') state.fc.autoRead = d.fcAutoRead;
+          if (typeof d.matchBestSec === 'number') state.matchBestSec = d.matchBestSec;
+        } catch (e) {}
+      }
+
+      function safeSave() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            mastered: state.mastered, theme: state.theme,
+            audioRate: state.audio.rate, audioMode: state.audio.mode,
+            audioVoice: state.audio.voiceURI, fcAutoRead: state.fc.autoRead,
+            matchBestSec: state.matchBestSec
+          }));
+        } catch (e) {}
+      }
+
+      function $(id) { return document.getElementById(id); }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = $('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+      }
+
+      function getChapter(chId) {
+        return CHAPTERS.find(function (c) { return c.id === chId; }) || CHAPTERS[0];
+      }
+
+      function formatKeywords(text) {
+        return text.replace(/\[\[(.*?)\]\]/g, '<span class="kw">$1</span>');
+      }
+
+      function stripKeywords(text) {
+        return text.replace(/\[\[|\]\]/g, '');
+      }
+
+      function updateProgressUI() {
+        const count = ACTIVE_ARTICLES.filter(function (a) { return !!state.mastered[a.id]; }).length;
+        const pct = Math.round((count / ACTIVE_ARTICLES.length) * 100);
+        $('progressText').textContent = count + '/' + ACTIVE_ARTICLES.length + ' Điều (' + pct + '%)';
+        $('progressBar').style.width = pct + '%';
+      }
+
+      function applyTheme() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $('themeToggleBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+      }
+
+      // =========================================================================
+      // 4. BỘ MÁY AUDIO CHỐNG TREO CHO iOS SAFARI & ANDROID CHROME
+      // =========================================================================
+      const speechSupported = ('speechSynthesis' in window) && ('SpeechSynthesisUtterance' in window);
+      let speechQueue = [], speechQueueIdx = 0, speechSessionId = 0;
+      let watchdogTimer = null, reflexInterval = null, sleepInterval = null, sleepEndTime = 0;
+      let loadedVoices = [];
+
+      function sanitizeForTTS(raw) {
+        let t = stripKeywords(raw).trim();
+        const rules = [
+          [/72\/VBHN-VPQH/g, '72 Văn bản hợp nhất Văn phòng Quốc hội'],
+          [/123\/2025\/QH15/g, '123 năm 2025 Quốc hội khóa 15'],
+          [/43\/2019\/QH14/g, '43 năm 2019 Quốc hội khóa 14'],
+          [/01\/01\/2026/g, 'mùng 1 tháng 1 năm 2026'],
+          [/01\/07\/2026/g, 'mùng 1 tháng 7 năm 2026'],
+          [/01\/07\/2020/g, 'mùng 1 tháng 7 năm 2020'],
+          [/GD&ĐT/g, 'Giáo dục và Đào tạo'],
+          [/GDQD/g, 'giáo dục quốc dân'],
+          [/GDPT/g, 'giáo dục phổ thông'],
+          [/GDMN/g, 'giáo dục mầm non'],
+          [/GDĐH/g, 'giáo dục đại học'],
+          [/GDNN/g, 'giáo dục nghề nghiệp'],
+          [/GDTX/g, 'giáo dục thường xuyên'],
+          [/GDĐP/g, 'giáo dục địa phương'],
+          [/THCS/g, 'Trung học cơ sở'],
+          [/THPT/g, 'Trung học phổ thông'],
+          [/UBND/g, 'Ủy ban nhân dân'],
+          [/HĐND/g, 'Hội đồng nhân dân'],
+          [/UBTVQH/g, 'Ủy ban Thường vụ Quốc hội'],
+          [/DTTS/g, 'Dân tộc thiểu số'],
+          [/ĐBKK/g, 'đặc biệt khó khăn'],
+          [/CSGD/g, 'cơ sở giáo dục'],
+          [/CBQLGD/g, 'cán bộ quản lý giáo dục'],
+          [/CBQL/g, 'cán bộ quản lý'],
+          [/NSNN/g, 'ngân sách nhà nước'],
+          [/SGK/g, 'sách giáo khoa'],
+          [/LLVT/g, 'lực lượng vũ trang'],
+          [/KHCN/g, 'khoa học công nghệ'],
+          [/NCKH/g, 'nghiên cứu khoa học'],
+          [/CSDL/g, 'cơ sở dữ liệu'],
+          [/CSVC/g, 'cơ sở vật chất'],
+          [/CLGD/g, 'chất lượng giáo dục'],
+          [/QLNN/g, 'quản lý nhà nước'],
+          [/QLGD/g, 'quản lý giáo dục'],
+          [/KT-XH/g, 'kinh tế xã hội'],
+          [/QP-AN/g, 'quốc phòng an ninh'],
+          [/CT-XH/g, 'chính trị xã hội'],
+          [/TDTT/g, 'thể dục thể thao'],
+          [/XHCN/g, 'xã hội chủ nghĩa'],
+          [/CNXH/g, 'chủ nghĩa xã hội'],
+          [/CBCCVC/g, 'cán bộ công chức viên chức'],
+          [/PTDT/g, 'phổ thông dân tộc'],
+          [/LĐTBXH/g, 'Lao động Thương binh và Xã hội'],
+          [/MTTQ/g, 'Mặt trận Tổ quốc'],
+          [/TNCS/g, 'Thanh niên Cộng sản'],
+          [/TNTP/g, 'Thiếu niên Tiền phong'],
+          [/VBHN/g, 'Văn bản hợp nhất'],
+          [/\bMN\b/g, 'mầm non'],
+          [/\bPT\b/g, 'phổ thông'],
+          [/\bTH\b/g, 'tiểu học'],
+          [/\bĐH\b/g, 'đại học'],
+          [/\bCĐ\b/g, 'cao đẳng'],
+          [/\bTC\b/g, 'trung cấp'],
+          [/\bTHN\b/g, 'trung học nghề'],
+          [/\bThS\b/g, 'thạc sĩ'],
+          [/\bVN\b/g, 'Việt Nam'],
+          [/\bQG\b/g, 'quốc gia'],
+          [/\bQT\b/g, 'quốc tế'],
+          [/\bGV\b/g, 'giáo viên'],
+          [/\bHS\b/g, 'học sinh'],
+          [/\bSV\b/g, 'sinh viên'],
+          [/\bTT\b/g, 'trung tâm'],
+          [/\bKCN\b/g, 'khu công nghiệp'],
+          [/\bSXKD\b/g, 'sản xuất kinh doanh'],
+          [/\bAI\b/g, 'trí tuệ nhân tạo'],
+          [/\bHL\b/g, 'hiệu lực'],
+          [/^(\d+[a-z]?)\.\s*/gi, 'Khoản $1, '],
+          [/^([a-zđ])\)\s*/gi, 'Điểm $1, '],
+          [/\//g, ' hoặc ']
+        ];
+        for (let i = 0; i < rules.length; i++) t = t.replace(rules[i][0], rules[i][1]);
+        return t;
+      }
+
+      function splitIntoChunks(text, lyricIdx) {
+        const clean = sanitizeForTTS(text);
+        if (clean.length <= 140) return [{ text: clean, lyricIdx: lyricIdx }];
+        const parts = clean.split(/([.;:!?]+\s*)/);
+        const chunks = [];
+        let buf = '';
+        for (let i = 0; i < parts.length; i++) {
+          if ((buf + parts[i]).length > 140 && buf.trim()) {
+            chunks.push({ text: buf.trim(), lyricIdx: lyricIdx });
+            buf = parts[i];
+          } else {
+            buf += parts[i];
+          }
+        }
+        if (buf.trim()) chunks.push({ text: buf.trim(), lyricIdx: lyricIdx });
+        return chunks;
+      }
+
+      function playSoftBeep() {
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          const ctx = new AudioCtx();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(700, ctx.currentTime);
+          gain.gain.setValueAtTime(0.08, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.22);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(); osc.stop(ctx.currentTime + 0.22);
+        } catch (e) {}
+      }
+
+      function refreshVoices() {
+        if (!speechSupported) return;
+        try {
+          loadedVoices = window.speechSynthesis.getVoices() || [];
+          const viVoices = loadedVoices.filter(function (v) { return (v.lang || '').toLowerCase().indexOf('vi') !== -1; });
+          const sel = $('audioVoice');
+          const pref = viVoices.find(function (v) { return /linh|google|an/i.test(v.name); }) || viVoices[0];
+          let html = '<option value="">Tự động (' + (pref ? pref.name : 'Tiếng Việt') + ')</option>';
+          viVoices.forEach(function (v) {
+            html += '<option value="' + v.voiceURI.replace(/"/g, '&quot;') + '">' + v.name + '</option>';
+          });
+          sel.innerHTML = html;
+          if (state.audio.voiceURI) sel.value = state.audio.voiceURI;
+        } catch (e) {}
+      }
+
+      function pickVoice() {
+        if (!loadedVoices.length && speechSupported) {
+          try { loadedVoices = window.speechSynthesis.getVoices() || []; } catch (e) {}
+        }
+        if (state.audio.voiceURI) {
+          const exact = loadedVoices.find(function (v) { return v.voiceURI === state.audio.voiceURI; });
+          if (exact) return exact;
+        }
+        const vi = loadedVoices.filter(function (v) { return (v.lang || '').toLowerCase().indexOf('vi') !== -1; });
+        return vi.find(function (v) { return /linh|google|an/i.test(v.name); }) || vi[0] || null;
+      }
+
+      function clearTimers() {
+        clearTimeout(watchdogTimer);
+        clearInterval(reflexInterval);
+        $('reflexBox').classList.remove('show');
+      }
+
+      function stopAudio() {
+        speechSessionId++;
+        clearTimers();
+        state.audio.isPlaying = false;
+        state.audio.singleId = null;
+        if (speechSupported) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+        updateAudioUI();
+        if (state.tab === 'study') renderStudyList();
+      }
+
+      function buildArticleQueue(art, mode) {
+        let q = splitIntoChunks(art.soDieu + '. ' + art.ten, 0);
+        if (mode === 'reflex') q.push({ type: 'pause', seconds: 4, lyricIdx: 0 });
+        if (mode === 'summary') {
+          q = q.concat(splitIntoChunks('Tóm tắt: ' + art.tomTat, art.noiDung.length + 1));
+        } else {
+          art.noiDung.forEach(function (line, idx) { q = q.concat(splitIntoChunks(line, idx + 1)); });
+        }
+        return q;
+      }
+
+      function startPlayArticle(art, isSingle) {
+        if (!speechSupported) { showToast('Trình duyệt không hỗ trợ đọc giọng nói.'); return; }
+        speechSessionId++;
+        const mySession = speechSessionId;
+        clearTimers();
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+
+        state.audio.isPlaying = true;
+        state.audio.singleId = isSingle ? art.id : null;
+        speechQueue = buildArticleQueue(art, isSingle ? 'continuous' : state.audio.mode);
+        speechQueueIdx = 0;
+
+        updateAudioUI();
+        if (state.tab === 'study') renderStudyList();
+        speakNextChunk(mySession);
+      }
+
+      function speakNextChunk(mySession) {
+        if (mySession !== speechSessionId || !state.audio.isPlaying) return;
+        if (speechQueueIdx >= speechQueue.length) {
+          if (state.audio.singleId) { stopAudio(); return; }
+          if (state.audio.loopOne) startPlayArticle(state.audio.playlist[state.audio.index], false);
+          else if (state.audio.index < state.audio.playlist.length - 1) {
+            state.audio.index++;
+            startPlayArticle(state.audio.playlist[state.audio.index], false);
+          } else {
+            stopAudio();
+            showToast('🎉 Đã đọc xong toàn bộ danh sách!');
+          }
+          return;
+        }
+
+        const item = speechQueue[speechQueueIdx];
+        if (item.type === 'pause') {
+          let remain = item.seconds;
+          $('reflexSec').textContent = remain;
+          $('reflexBox').classList.add('show');
+          $('audioCurrentSentence').textContent = '⏱ Đang dừng ' + remain + ' giây để bạn tự nhẩm lại...';
+          reflexInterval = setInterval(function () {
+            if (mySession !== speechSessionId || !state.audio.isPlaying) { clearInterval(reflexInterval); return; }
+            remain--;
+            if (remain <= 0) {
+              clearInterval(reflexInterval);
+              $('reflexBox').classList.remove('show');
+              playSoftBeep();
+              speechQueueIdx++;
+              speakNextChunk(mySession);
+            } else $('reflexSec').textContent = remain;
+          }, 1000);
+          return;
+        }
+
+        highlightLyric(item.lyricIdx);
+        $('audioCurrentSentence').textContent = item.text;
+
+        const utter = new SpeechSynthesisUtterance(item.text);
+        utter.lang = 'vi-VN';
+        utter.rate = state.audio.rate;
+        const v = pickVoice();
+        if (v) utter.voice = v;
+
+        let finished = false;
+        function done() {
+          if (finished || mySession !== speechSessionId || !state.audio.isPlaying) return;
+          finished = true;
+          clearTimeout(watchdogTimer);
+          speechQueueIdx++;
+          speakNextChunk(mySession);
+        }
+        utter.onend = done;
+        utter.onerror = done;
+
+        const estMs = Math.max(4500, Math.round((item.text.length * 95) / state.audio.rate) + 3500);
+        clearTimeout(watchdogTimer);
+        watchdogTimer = setTimeout(done, estMs);
+
+        try { window.speechSynthesis.speak(utter); } catch (e) { done(); }
+      }
+
+      function speakOneShot(text) {
+        if (!speechSupported) { showToast('Trình duyệt không hỗ trợ đọc giọng nói.'); return; }
+        speechSessionId++;
+        clearTimers();
+        state.audio.isPlaying = false;
+        state.audio.singleId = null;
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+        const utter = new SpeechSynthesisUtterance(sanitizeForTTS(text));
+        utter.lang = 'vi-VN';
+        utter.rate = state.audio.rate;
+        const v = pickVoice();
+        if (v) utter.voice = v;
+        try { window.speechSynthesis.speak(utter); } catch (e) {}
+        updateAudioUI();
+      }
+
+      function highlightLyric(idx) {
+        const lines = $('audioLyrics').querySelectorAll('.lyric-line');
+        lines.forEach(function (el, i) {
+          el.classList.toggle('active', i === idx);
+          if (i === idx && state.tab === 'audio') el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+
+      function rebuildAudioPlaylist() {
+        const src = state.audio.source;
+        if (src === 'all') state.audio.playlist = ACTIVE_ARTICLES.slice();
+        else if (src === 'new2026') state.audio.playlist = ACTIVE_ARTICLES.filter(function (a) { return a.status === 'amended' || a.status === 'new'; });
+        else if (src === 'unmastered') state.audio.playlist = ACTIVE_ARTICLES.filter(function (a) { return !state.mastered[a.id]; });
+        else state.audio.playlist = ACTIVE_ARTICLES.filter(function (a) { return a.chuong === Number(src); });
+
+        if (!state.audio.playlist.length) {
+          state.audio.playlist = ACTIVE_ARTICLES.slice();
+          showToast('Danh sách trống! Chuyển sang toàn bộ 100 Điều hiệu lực.');
+        }
+        state.audio.index = 0;
+        updateAudioUI();
+      }
+
+      function updateAudioUI() {
+        const art = state.audio.playlist[state.audio.index] || ACTIVE_ARTICLES[0];
+        const ch = getChapter(art.chuong);
+        $('audioNowChap').textContent = 'Chương ' + ch.roman + ' • ' + ch.title;
+        $('audioNowTitle').textContent = art.soDieu + '. ' + art.ten;
+        $('audioPlayBtn').textContent = state.audio.isPlaying ? '⏸' : '▶';
+        $('audioLoopBtn').classList.toggle('active-toggle', state.audio.loopOne);
+
+        const isM = !!state.mastered[art.id];
+        const mBtn = $('audioMarkMasteredBtn');
+        mBtn.textContent = isM ? '✅ Đã thuộc' : '+ Đánh dấu thuộc';
+        mBtn.className = 'btn btn-sm ' + (isM ? 'btn-success' : '');
+
+        const lines = [art.soDieu + '. ' + art.ten].concat(art.noiDung).concat(['💡 Tóm tắt: ' + art.tomTat]);
+        $('audioLyrics').innerHTML = lines.map(function (l) {
+          return '<div class="lyric-line">' + stripKeywords(l) + '</div>';
+        }).join('');
+
+        $('playlistCount').textContent = state.audio.playlist.length;
+        $('audioPlaylist').innerHTML = state.audio.playlist.map(function (item, idx) {
+          const cur = idx === state.audio.index;
+          return '<button class="playlist-item' + (cur ? ' current' : '') + '" data-pidx="' + idx + '">' +
+            '<span>' + item.soDieu + '. ' + item.ten + '</span>' +
+            '<span>' + (state.mastered[item.id] ? '✅' : (cur && state.audio.isPlaying ? '🔊' : '')) + '</span>' +
+          '</button>';
+        }).join('');
+
+        document.querySelectorAll('[data-rate]').forEach(function (b) {
+          b.classList.toggle('btn-primary', Number(b.getAttribute('data-rate')) === state.audio.rate);
+        });
+
+        const mini = $('miniPlayer');
+        if (state.audio.isPlaying && state.tab !== 'audio') {
+          const curArt = state.audio.singleId ? ARTICLES.find(function (a) { return a.id === state.audio.singleId; }) : art;
+          $('miniTitle').textContent = curArt.soDieu + '. ' + curArt.ten;
+          $('miniSub').textContent = 'Đang phát • ' + state.audio.rate + 'x • Chạm để mở';
+          mini.classList.add('show');
+        } else {
+          mini.classList.remove('show');
+        }
+      }
+
+      // =========================================================================
+      // 5. TAB SỔ TAY
+      // =========================================================================
+      function renderChapterPills() {
+        let html = '<button class="pill' + (state.studyChapter === 'all' ? ' active' : '') + '" data-ch="all">Tất cả</button>';
+        CHAPTERS.forEach(function (ch) {
+          html += '<button class="pill' + (String(state.studyChapter) === String(ch.id) ? ' active' : '') + '" data-ch="' + ch.id + '">Ch.' + ch.roman + '</button>';
+        });
+        $('chapterPills').innerHTML = html;
+      }
+
+      function renderStudyList() {
+        const q = state.studySearch.trim().toLowerCase();
+        const filtered = ARTICLES.filter(function (a) {
+          if (state.hideRepealed && a.status === 'repealed') return false;
+          if (state.studyChapter !== 'all' && a.chuong !== Number(state.studyChapter)) return false;
+          if (state.studyFilter === 'new2026' && a.status !== 'amended' && a.status !== 'new') return false;
+          if (state.studyFilter === 'mastered' && (!state.mastered[a.id] || a.status === 'repealed')) return false;
+          if (state.studyFilter === 'unmastered' && (state.mastered[a.id] || a.status === 'repealed')) return false;
+          if (q) {
+            const hay = (a.soDieu + ' ' + a.ten + ' ' + a.tomTat + ' ' + a.noiDung.join(' ')).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        if (!filtered.length) {
+          $('studyList').innerHTML = '<div class="card" style="text-align:center; color:var(--text-muted);">Không tìm thấy Điều luật phù hợp.</div>';
+          return;
+        }
+
+        $('studyList').innerHTML = filtered.map(function (art) {
+          const ch = getChapter(art.chuong);
+          const isOpen = !!state.openArticles[art.id];
+          const isM = !!state.mastered[art.id];
+          const isRep = art.status === 'repealed';
+          const isReading = state.audio.isPlaying && state.audio.singleId === art.id;
+
+          let tags = '';
+          if (art.status === 'amended' || art.status === 'new') tags += '<span class="badge badge-new">Mới 2026</span>';
+          if (art.hl) tags += '<span class="badge badge-hl">HL ' + art.hl + '</span>';
+          if (isRep) tags += '<span class="badge badge-rep">Đã bãi bỏ</span>';
+
+          const clauses = art.noiDung.map(function (line) {
+            const isSub = /^\s+[a-zđ]\)/i.test(line);
+            return '<li class="clause-item' + (isSub ? ' clause-sub' : '') + '">' + formatKeywords(line.trim()) + '</li>';
+          }).join('');
+
+          const btns = isRep ? '' : (
+            '<button class="btn btn-sm ' + (isReading ? 'btn-danger' : '') + '" data-action="speak-art" data-id="' + art.id + '">' + (isReading ? '⏹' : '🔊') + '</button>' +
+            '<button class="btn btn-sm ' + (isM ? 'btn-success' : '') + '" data-action="mark-art" data-id="' + art.id + '">' + (isM ? '✅' : '○') + '</button>'
+          );
+
+          return '<div class="article-card' + (isOpen ? ' open' : '') + (isM ? ' mastered' : '') + (isRep ? ' repealed' : '') + (state.cloze ? ' cloze-on' : '') + '">' +
+            '<div class="article-head" data-action="toggle-art" data-id="' + art.id + '">' +
+              '<div>' +
+                '<div><span class="article-num">' + art.soDieu + '</span><span class="article-title">' + art.ten + '</span></div>' +
+                '<div class="article-meta"><span>Ch.' + ch.roman + ': ' + ch.title + '</span>' + tags + '</div>' +
+              '</div>' +
+              '<div class="row" style="flex-shrink:0; gap:5px;">' + btns + '</div>' +
+            '</div>' +
+            '<div class="article-body">' +
+              '<ul class="clause-list">' + clauses + '</ul>' +
+              '<div class="teal-box">💡 <strong>Tóm tắt nhớ nhanh:</strong> ' + art.tomTat + '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      // =========================================================================
+      // 6. TAB FLASHCARD 3D
+      // =========================================================================
+      function rebuildFlashcards() {
+        const f = state.fc.filter;
+        if (f === 'all') state.fc.deck = ACTIVE_ARTICLES.slice();
+        else if (f === 'new2026') state.fc.deck = ACTIVE_ARTICLES.filter(function (a) { return a.status === 'amended' || a.status === 'new'; });
+        else if (f === 'unmastered') state.fc.deck = ACTIVE_ARTICLES.filter(function (a) { return !state.mastered[a.id]; });
+        else state.fc.deck = ACTIVE_ARTICLES.filter(function (a) { return a.chuong === Number(f); });
+
+        if (!state.fc.deck.length) {
+          state.fc.deck = ACTIVE_ARTICLES.slice();
+          showToast('Đã thuộc hết! Hiển thị lại toàn bộ 100 thẻ.');
+        }
+        state.fc.index = 0;
+        state.fc.flipped = false;
+        renderFlashcard();
+      }
+
+      function renderFlashcard() {
+        const art = state.fc.deck[state.fc.index] || ACTIVE_ARTICLES[0];
+        const ch = getChapter(art.chuong);
+        $('fcCounter').textContent = 'Thẻ ' + (state.fc.index + 1) + ' / ' + state.fc.deck.length;
+        $('fcCard').classList.toggle('flipped', state.fc.flipped);
+        $('fcFrontChap').textContent = 'Chương ' + ch.roman + (art.status === 'amended' || art.status === 'new' ? ' • ✨ Mới 2026' : '');
+
+        if (state.fc.mode === 'num2title') $('fcFrontMain').textContent = art.soDieu;
+        else if (state.fc.mode === 'title2num') $('fcFrontMain').textContent = art.ten;
+        else $('fcFrontMain').textContent = '"' + art.tomTat + '"';
+
+        $('fcFrontStatus').textContent = state.mastered[art.id] ? 'Trạng thái: ✅ Đã thuộc' : 'Trạng thái: ○ Chưa thuộc';
+        $('fcBackTitle').textContent = art.soDieu + '. ' + art.ten;
+        $('fcBackContent').innerHTML = art.noiDung.map(function (l) {
+          return '<div style="margin-bottom:5px;">' + stripKeywords(l) + '</div>';
+        }).join('');
+        $('fcBackTip').textContent = '💡 Tóm tắt: ' + art.tomTat;
+      }
+
+      // =========================================================================
+      // 7. TAB LUYỆN THI & GHÉP CẶP
+      // =========================================================================
+      let quizList = [], quizIdx = 0, quizScore = 0, quizAnswered = false;
+
+      function shuffle(arr) {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+        }
+        return a;
+      }
+
+      function generateDynamicQuestions(count) {
+        return shuffle(ACTIVE_ARTICLES).slice(0, count).map(function (art) {
+          const wrong = shuffle(ACTIVE_ARTICLES.filter(function (x) { return x.id !== art.id; })).slice(0, 3);
+          const optsRaw = shuffle([art].concat(wrong));
+          return {
+            q: 'Nội dung "' + art.ten + '" được quy định tại Điều nào của Luật Giáo dục 2026?',
+            opts: optsRaw.map(function (o) { return o.soDieu; }),
+            ans: optsRaw.findIndex(function (o) { return o.id === art.id; }),
+            exp: art.soDieu + '. ' + art.ten + ' (Chương ' + getChapter(art.chuong).roman + '): ' + art.tomTat
+          };
+        });
+      }
+
+      function startQuiz() {
+        const scope = $('quizScope').value;
+        if (scope === 'dyn') quizList = generateDynamicQuestions(15);
+        else quizList = shuffle(STATIC_QUIZ).slice(0, Number(scope));
+        quizIdx = 0; quizScore = 0;
+        renderQuizQuestion();
+      }
+
+      function renderQuizQuestion() {
+        quizAnswered = false;
+        const item = quizList[quizIdx];
+        $('quizNumLabel').textContent = 'Câu ' + (quizIdx + 1) + ' / ' + quizList.length;
+        $('quizScoreBadge').textContent = 'Điểm: ' + quizScore + '/' + quizIdx;
+        $('quizQuestion').textContent = item.q;
+        $('quizExplain').classList.add('hidden');
+        $('quizFeedback').textContent = '';
+        $('quizNextBtn').classList.add('hidden');
+        const letters = ['A', 'B', 'C', 'D'];
+        $('quizOptions').innerHTML = item.opts.map(function (opt, i) {
+          return '<button class="quiz-opt" data-qopt="' + i + '"><strong>' + letters[i] + '.</strong> ' + opt + '</button>';
+        }).join('');
+      }
+
+      // Game Ghép cặp
+      let matchSelLeft = null, matchPairsDone = 0, matchSec = 0, matchTimer = null;
+
+      function startMatchGame() {
+        clearInterval(matchTimer);
+        matchSelLeft = null; matchPairsDone = 0; matchSec = 0;
+        $('matchTimer').textContent = '⏱ 0s';
+        $('matchRecordText').textContent = state.matchBestSec !== null ? ('🏆 Kỷ lục tốt nhất: ' + state.matchBestSec + ' giây') : 'Chạm 1 ô bên trái rồi chạm ô tương ứng bên phải';
+
+        const chVal = $('matchChapter').value;
+        let pool = chVal === 'all' ? ACTIVE_ARTICLES : ACTIVE_ARTICLES.filter(function (a) { return a.chuong === Number(chVal); });
+        if (pool.length < 6) pool = ACTIVE_ARTICLES;
+        const chosen = shuffle(pool).slice(0, 6);
+        const left = shuffle(chosen), right = shuffle(chosen);
+
+        $('matchLeft').innerHTML = left.map(function (a) {
+          return '<button class="match-item" data-mleft="' + a.id + '">' + a.soDieu + '</button>';
+        }).join('');
+        $('matchRight').innerHTML = right.map(function (a) {
+          return '<button class="match-item" data-mright="' + a.id + '">' + a.ten + '</button>';
+        }).join('');
+
+        matchTimer = setInterval(function () {
+          matchSec++;
+          $('matchTimer').textContent = '⏱ ' + matchSec + 's';
+        }, 1000);
+      }
+
+      // =========================================================================
+      // 8. SƠ ĐỒ 9 CHƯƠNG & GẮN SỰ KIỆN
+      // =========================================================================
+      function renderChapterMap() {
+        $('chapterMapBody').innerHTML = CHAPTERS.map(function (ch) {
+          const allCh = ARTICLES.filter(function (a) { return a.chuong === ch.id; });
+          const act = allCh.filter(function (a) { return a.status !== 'repealed'; }).length;
+          const rep = allCh.length - act;
+          return '<tr class="chap-row" data-jumpch="' + ch.id + '">' +
+            '<td><strong>Chương ' + ch.roman + '</strong></td>' +
+            '<td>' + ch.range + '</td>' +
+            '<td><span class="badge badge-new">' + act + ' HL</span>' + (rep ? ' <span class="badge badge-rep">' + rep + ' bãi bỏ</span>' : '') + '</td>' +
+            '<td>' + ch.title + '</td>' +
+          '</tr>';
+        }).join('');
+      }
+
+      function switchTab(tabName) {
+        state.tab = tabName;
+        document.querySelectorAll('.tab-panel').forEach(function (p) { p.classList.toggle('active', p.id === 'tab-' + tabName); });
+        document.querySelectorAll('.nav-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-tab') === tabName); });
+        updateAudioUI();
+        if (tabName === 'study') renderStudyList();
+        if (tabName === 'flashcard') renderFlashcard();
+      }
+
+      function populateSelects() {
+        const aSel = $('audioSource'), fSel = $('fcFilter'), mSel = $('matchChapter');
+        CHAPTERS.forEach(function (ch) {
+          const opt = '<option value="' + ch.id + '">Chương ' + ch.roman + ': ' + ch.title + '</option>';
+          aSel.insertAdjacentHTML('beforeend', opt);
+          fSel.insertAdjacentHTML('beforeend', opt);
+          mSel.insertAdjacentHTML('beforeend', opt);
+        });
+      }
+
+      function bindEvents() {
+        document.querySelectorAll('.nav-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () { switchTab(btn.getAttribute('data-tab')); });
+        });
+
+        $('themeToggleBtn').addEventListener('click', function () {
+          state.theme = state.theme === 'dark' ? 'light' : 'dark';
+          safeSave(); applyTheme();
+        });
+
+        // Study
+        $('studySearch').addEventListener('input', function (e) { state.studySearch = e.target.value; renderStudyList(); });
+        $('clozeToggleBtn').addEventListener('click', function () {
+          state.cloze = !state.cloze;
+          $('clozeToggleBtn').textContent = '👁️ Che từ khóa: ' + (state.cloze ? 'BẬT' : 'TẮT');
+          $('clozeToggleBtn').classList.toggle('btn-teal', state.cloze);
+          renderStudyList();
+        });
+        $('hideRepealedChk').addEventListener('change', function (e) { state.hideRepealed = e.target.checked; renderStudyList(); });
+        $('chapterPills').addEventListener('click', function (e) {
+          const p = e.target.closest('[data-ch]');
+          if (!p) return;
+          state.studyChapter = p.getAttribute('data-ch');
+          renderChapterPills(); renderStudyList();
+        });
+        document.querySelectorAll('[data-sfilter]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.studyFilter = btn.getAttribute('data-sfilter');
+            document.querySelectorAll('[data-sfilter]').forEach(function (b) { b.classList.toggle('btn-primary', b === btn); });
+            renderStudyList();
+          });
+        });
+        $('expandAllBtn').addEventListener('click', function () { ARTICLES.forEach(function (a) { state.openArticles[a.id] = true; }); renderStudyList(); });
+        $('collapseAllBtn').addEventListener('click', function () { state.openArticles = {}; renderStudyList(); });
+
+        $('studyList').addEventListener('click', function (e) {
+          const kw = e.target.closest('.kw');
+          if (kw && state.cloze) { kw.classList.toggle('revealed'); return; }
+          const btn = e.target.closest('[data-action]');
+          if (!btn) return;
+          const action = btn.getAttribute('data-action');
+          const id = btn.getAttribute('data-id');
+          if (action === 'speak-art') {
+            e.stopPropagation();
+            if (state.audio.isPlaying && state.audio.singleId === id) stopAudio();
+            else { const art = ARTICLES.find(function (a) { return a.id === id; }); if (art) startPlayArticle(art, true); }
+          } else if (action === 'mark-art') {
+            e.stopPropagation();
+            state.mastered[id] = !state.mastered[id];
+            safeSave(); updateProgressUI(); renderStudyList();
+            showToast(state.mastered[id] ? '✅ Đã đánh dấu thuộc!' : '○ Đã bỏ đánh dấu');
+          } else if (action === 'toggle-art') {
+            state.openArticles[id] = !state.openArticles[id];
+            renderStudyList();
+          }
+        });
+
+        // Audio
+        $('testAudioBtn').addEventListener('click', function () {
+          playSoftBeep();
+          speakOneShot('Xin chào! Âm thanh học Luật Giáo dục 2026 đã sẵn sàng.');
+          showToast('🔊 Đang phát âm thanh thử...');
+        });
+        $('audioPlayBtn').addEventListener('click', function () {
+          if (state.audio.isPlaying) stopAudio();
+          else startPlayArticle(state.audio.playlist[state.audio.index] || ACTIVE_ARTICLES[0], false);
+        });
+        $('audioStopBtn').addEventListener('click', stopAudio);
+        $('audioPrevBtn').addEventListener('click', function () {
+          const len = state.audio.playlist.length;
+          state.audio.index = (state.audio.index - 1 + len) % len;
+          if (state.audio.isPlaying) startPlayArticle(state.audio.playlist[state.audio.index], false);
+          else updateAudioUI();
+        });
+        $('audioNextBtn').addEventListener('click', function () {
+          const len = state.audio.playlist.length;
+          state.audio.index = (state.audio.index + 1) % len;
+          if (state.audio.isPlaying) startPlayArticle(state.audio.playlist[state.audio.index], false);
+          else updateAudioUI();
+        });
+        $('audioLoopBtn').addEventListener('click', function () {
+          state.audio.loopOne = !state.audio.loopOne;
+          updateAudioUI();
+          showToast(state.audio.loopOne ? '🔁 Bật lặp lại 1 Điều' : 'Tắt lặp lại');
+        });
+        $('audioMode').addEventListener('change', function (e) {
+          state.audio.mode = e.target.value; safeSave();
+          if (state.audio.isPlaying) startPlayArticle(state.audio.playlist[state.audio.index], false);
+        });
+        $('audioSource').addEventListener('change', function (e) { state.audio.source = e.target.value; rebuildAudioPlaylist(); });
+        $('audioVoice').addEventListener('change', function (e) { state.audio.voiceURI = e.target.value; safeSave(); });
+        document.querySelectorAll('[data-rate]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.audio.rate = Number(btn.getAttribute('data-rate')); safeSave(); updateAudioUI();
+            if (state.audio.isPlaying) startPlayArticle(state.audio.playlist[state.audio.index], !!state.audio.singleId);
+          });
+        });
+        $('audioSleep').addEventListener('change', function (e) {
+          clearInterval(sleepInterval);
+          const mins = Number(e.target.value);
+          const badge = $('sleepBadge');
+          if (!mins) { badge.classList.add('hidden'); return; }
+          sleepEndTime = Date.now() + mins * 60000;
+          badge.classList.remove('hidden');
+          showToast('⏰ Hẹn giờ tắt sau ' + mins + ' phút');
+          sleepInterval = setInterval(function () {
+            const diff = sleepEndTime - Date.now();
+            if (diff <= 0) {
+              clearInterval(sleepInterval); badge.classList.add('hidden'); $('audioSleep').value = '0';
+              stopAudio(); showToast('⏰ Hết giờ hẹn, tự động dừng phát.'); return;
+            }
+            badge.textContent = Math.floor(diff / 60000) + ':' + String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+          }, 1000);
+        });
+        $('audioPlaylist').addEventListener('click', function (e) {
+          const item = e.target.closest('[data-pidx]');
+          if (!item) return;
+          state.audio.index = Number(item.getAttribute('data-pidx'));
+          startPlayArticle(state.audio.playlist[state.audio.index], false);
+        });
+        $('audioMarkMasteredBtn').addEventListener('click', function () {
+          const art = state.audio.playlist[state.audio.index];
+          if (!art) return;
+          state.mastered[art.id] = !state.mastered[art.id];
+          safeSave(); updateProgressUI(); updateAudioUI();
+        });
+
+        // Mini player
+        $('miniPlayerOpen').addEventListener('click', function () { switchTab('audio'); });
+        $('miniPlayBtn').addEventListener('click', stopAudio);
+        $('miniNextBtn').addEventListener('click', function () {
+          const len = state.audio.playlist.length;
+          state.audio.index = (state.audio.index + 1) % len;
+          startPlayArticle(state.audio.playlist[state.audio.index], false);
+        });
+        $('miniStopBtn').addEventListener('click', stopAudio);
+
+        // Flashcard
+        $('fcFilter').addEventListener('change', function (e) { state.fc.filter = e.target.value; rebuildFlashcards(); });
+        $('fcMode').addEventListener('change', function (e) { state.fc.mode = e.target.value; state.fc.flipped = false; renderFlashcard(); });
+        $('fcAutoRead').addEventListener('change', function (e) { state.fc.autoRead = e.target.checked; safeSave(); });
+        $('fcCard').addEventListener('click', function (e) {
+          if (e.target.closest('button')) return;
+          state.fc.flipped = !state.fc.flipped;
+          renderFlashcard();
+        });
+        $('fcReadFrontBtn').addEventListener('click', function (e) { e.stopPropagation(); speakOneShot($('fcFrontMain').textContent); });
+        $('fcReadBackBtn').addEventListener('click', function (e) {
+          e.stopPropagation();
+          const art = state.fc.deck[state.fc.index];
+          if (art) speakOneShot(art.soDieu + '. ' + art.ten + '. ' + art.tomTat);
+        });
+        $('fcPrevBtn').addEventListener('click', function () {
+          const len = state.fc.deck.length;
+          state.fc.index = (state.fc.index - 1 + len) % len;
+          state.fc.flipped = false; renderFlashcard();
+          if (state.fc.autoRead) speakOneShot($('fcFrontMain').textContent);
+        });
+        $('fcNextBtn').addEventListener('click', function () {
+          const len = state.fc.deck.length;
+          state.fc.index = (state.fc.index + 1) % len;
+          state.fc.flipped = false; renderFlashcard();
+          if (state.fc.autoRead) speakOneShot($('fcFrontMain').textContent);
+        });
+        $('fcMasteredBtn').addEventListener('click', function () {
+          const art = state.fc.deck[state.fc.index];
+          if (!art) return;
+          state.mastered[art.id] = true; safeSave(); updateProgressUI();
+          showToast('✅ Đã thuộc ' + art.soDieu); $('fcNextBtn').click();
+        });
+        $('fcReviewBtn').addEventListener('click', function () {
+          const art = state.fc.deck[state.fc.index];
+          if (!art) return;
+          state.mastered[art.id] = false; safeSave(); updateProgressUI();
+          showToast('🔄 Cần ôn lại ' + art.soDieu); $('fcNextBtn').click();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (state.tab !== 'flashcard' || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+          if (e.code === 'Space') { e.preventDefault(); state.fc.flipped = !state.fc.flipped; renderFlashcard(); }
+          else if (e.code === 'ArrowRight') $('fcNextBtn').click();
+          else if (e.code === 'ArrowLeft') $('fcPrevBtn').click();
+        });
+
+        // Quiz & Match
+        $('modeQuizBtn').addEventListener('click', function () {
+          $('quizPanel').classList.remove('hidden'); $('matchPanel').classList.add('hidden');
+          $('modeQuizBtn').classList.add('btn-primary'); $('modeMatchBtn').classList.remove('btn-primary');
+          clearInterval(matchTimer);
+        });
+        $('modeMatchBtn').addEventListener('click', function () {
+          $('quizPanel').classList.add('hidden'); $('matchPanel').classList.remove('hidden');
+          $('modeMatchBtn').classList.add('btn-primary'); $('modeQuizBtn').classList.remove('btn-primary');
+          startMatchGame();
+        });
+        $('quizRestartBtn').addEventListener('click', startQuiz);
+        $('quizScope').addEventListener('change', startQuiz);
+        $('quizOptions').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-qopt]');
+          if (!btn || quizAnswered) return;
+          quizAnswered = true;
+          const pick = Number(btn.getAttribute('data-qopt'));
+          const item = quizList[quizIdx];
+          const allBtns = $('quizOptions').querySelectorAll('.quiz-opt');
+          if (pick === item.ans) {
+            quizScore++; btn.classList.add('correct');
+            $('quizFeedback').textContent = '✅ Chính xác!'; $('quizFeedback').style.color = 'var(--success)';
+          } else {
+            btn.classList.add('wrong');
+            if (allBtns[item.ans]) allBtns[item.ans].classList.add('correct');
+            $('quizFeedback').textContent = '❌ Chưa đúng rồi!'; $('quizFeedback').style.color = 'var(--danger)';
+          }
+          $('quizScoreBadge').textContent = 'Điểm: ' + quizScore + '/' + (quizIdx + 1);
+          $('quizExplain').textContent = '💡 Giải thích: ' + item.exp;
+          $('quizExplain').classList.remove('hidden');
+          $('quizNextBtn').textContent = quizIdx < quizList.length - 1 ? 'Câu tiếp theo ➡' : '🏆 Làm bộ mới';
+          $('quizNextBtn').classList.remove('hidden');
+        });
+        $('quizNextBtn').addEventListener('click', function () {
+          if (quizIdx < quizList.length - 1) { quizIdx++; renderQuizQuestion(); }
+          else { showToast('🏆 Hoàn thành! Điểm: ' + quizScore + '/' + quizList.length); startQuiz(); }
+        });
+
+        $('matchRestartBtn').addEventListener('click', startMatchGame);
+        $('matchChapter').addEventListener('change', startMatchGame);
+        $('matchLeft').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-mleft]');
+          if (!btn || btn.classList.contains('matched')) return;
+          $('matchLeft').querySelectorAll('.match-item').forEach(function (b) { b.classList.remove('selected'); });
+          btn.classList.add('selected'); matchSelLeft = btn;
+        });
+        $('matchRight').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-mright]');
+          if (!btn || btn.classList.contains('matched') || !matchSelLeft) return;
+          if (matchSelLeft.getAttribute('data-mleft') === btn.getAttribute('data-mright')) {
+            matchSelLeft.classList.remove('selected'); matchSelLeft.classList.add('matched');
+            btn.classList.add('matched'); matchSelLeft = null; matchPairsDone++;
+            if (matchPairsDone === 6) {
+              clearInterval(matchTimer);
+              if (state.matchBestSec === null || matchSec < state.matchBestSec) {
+                state.matchBestSec = matchSec; safeSave();
+                $('matchRecordText').textContent = '🏆 Kỷ lục mới: ' + matchSec + ' giây!';
+              }
+              showToast('🎉 Ghép xong 6 cặp trong ' + matchSec + ' giây!');
+            }
+          } else {
+            btn.classList.add('error');
+            setTimeout(function () { btn.classList.remove('error'); }, 350);
+          }
+        });
+
+        // Jump from Chapter Map
+        $('chapterMapBody').addEventListener('click', function (e) {
+          const tr = e.target.closest('[data-jumpch]');
+          if (!tr) return;
+          state.studyChapter = tr.getAttribute('data-jumpch');
+          renderChapterPills();
+          switchTab('study');
+          showToast('Đã mở Chương ' + getChapter(Number(state.studyChapter)).roman);
+        });
+      }
+
+      // =========================================================================
+      // 9. KHỞI CHẠY
+      // =========================================================================
+      function init() {
+        safeLoad(); applyTheme(); populateSelects(); updateProgressUI();
+        renderChapterPills(); renderStudyList(); renderChapterMap();
+        $('audioMode').value = state.audio.mode;
+        $('fcAutoRead').checked = state.fc.autoRead;
+
+        if (!speechSupported) $('audioUnsupportedBox').classList.remove('hidden');
+        else {
+          refreshVoices();
+          try { window.speechSynthesis.onvoiceschanged = refreshVoices; } catch (e) {}
+        }
+
+        updateAudioUI(); renderFlashcard(); startQuiz(); bindEvents();
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>
